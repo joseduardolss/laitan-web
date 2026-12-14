@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Categorías y productos | Suzhou Laitan International Trade</title>
+<meta name="description" content="Categorías y productos que Laitan ya ha fabricado con fábricas en China: maquinaria agrícola, ferretería y herramientas eléctricas, denim, bienestar y electrónica de consumo.">
+<!-- META PIXEL: pegar aquí el código del Pixel de Meta [PENDIENTE: ID del Pixel] -->
+<script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+<style>
+.pattern{background-color:var(--mist);background-image:radial-gradient(circle,rgba(14,42,92,.10) 1.1px,transparent 1.4px);background-size:22px 22px;position:relative;overflow:hidden}
+.pattern>.arcs{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pattern>.wrap{position:relative}
+.cathead{padding-block:clamp(36px,5vw,64px)}
+.cathead h1{font-size:clamp(34px,5vw,54px);margin:10px 0 16px}
+.crumbs{font-size:14px;color:var(--muted);margin-bottom:14px}.crumbs a{color:var(--muted);text-decoration:none}.crumbs a:hover{color:var(--blue)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.tabs a{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:500;font-size:15px;text-decoration:none;display:inline-flex;align-items:center;transition:all .25s}
+.tabs a:hover{border-color:var(--blue);color:var(--blue)}.tabs a.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.grid.cats{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.pc{display:flex!important;flex-direction:column;overflow:hidden}
+.pc .pic{aspect-ratio:1/1}.cats .pc .pic{aspect-ratio:4/3}
+.pc .tx{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}.pc .tx p{color:var(--muted);font-size:15px}
+.pc .more{margin-top:auto;padding-top:8px}
+.badge{align-self:flex-start;display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;color:var(--blue);background:rgba(30,79,216,.09)}
+.prod{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.prod h1{font-size:clamp(30px,4vw,44px);margin:12px 0 14px}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:24px;background:#fff;border:1px solid var(--line);scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal>div{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:1/1;cursor:zoom-in}.gal img,.gal svg{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.thumbs button{width:76px;height:76px;border:2px solid var(--line);border-radius:14px;background:#fff;padding:0;cursor:pointer;overflow:hidden;transition:border-color .25s,transform .25s}
+.thumbs button:hover{transform:translateY(-2px)}.thumbs button.on{border-color:var(--blue)}.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.spec{border-collapse:collapse;width:100%;font-size:15px;margin-top:20px}
+.spec th,.spec td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.spec th{width:44%;font-weight:500;color:var(--muted)}
+.brand{background:var(--mist);border-radius:18px;padding:16px 20px;margin:20px 0}
+.acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.moqbig{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:600}
+.moqbig b{font:600 12px Inter;letter-spacing:.1em;color:var(--blue)}
+.moqbig.dark{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}.moqbig.dark b{color:var(--sky)}
+.interes{margin-top:clamp(36px,5vw,64px);background:var(--blue);color:#fff;border-radius:28px;padding:clamp(26px,4vw,48px);display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+.interes p{color:#DDE6FA;margin-top:10px;max-width:46ch}
+.cta.line{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);box-shadow:none}.cta.line:hover{background:rgba(255,255,255,.12)}
+.strip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);margin-top:clamp(40px,6vw,72px);overflow:hidden;background:var(--navy);color:#fff;border-radius:28px}
+.strip .ph{min-height:300px;position:relative}.strip .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.strip .tx{padding:clamp(26px,4vw,52px);display:grid;gap:14px;align-content:center}.strip .tx p{color:#C9D6F2}.strip .kicker{color:var(--sky)}
+@media(max-width:820px){.prod,.strip{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:1fr 1fr;gap:12px}.grid.cats{grid-template-columns:1fr}.pc .tx{padding:14px 14px 18px}.strip .ph{min-height:220px}}
+</style>
+</head>
+<body>
+
+<header id="nav"></header>
+
+<main>
+<section class="band pattern cathead" id="top">
+  <svg class="arcs" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-40 620 Q420 120 980 420 T1500 260" fill="none" stroke="#1E4FD8" stroke-opacity=".18" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/><path d="M-60 300 Q500 -80 1500 560" fill="none" stroke="#1E4FD8" stroke-opacity=".12" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/></svg>
+  <div class="wrap" id="head"><h1>Categorías</h1></div>
+</section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap" id="v"></div></section>
+
+<section class="band apply">
+  <svg class="arcs" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-40 620 Q420 120 980 420 T1500 260" fill="none" stroke="#7FA8FF" stroke-opacity=".3" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/></svg>
+  <div class="wrap">
+    <h2 class="reveal">¿Quieres que diagnostiquemos tu caso?</h2>
+    <p class="lead reveal" style="--i:1">Para trabajar juntos, primero queremos entender tu negocio. Te damos un diagnóstico completo de tu caso en menos de 5 minutos.</p>
+    <a class="cta white reveal" style="--i:2" href="https://wearejds.com/es/diagnostico/formulario-laitan">Hacer mi diagnóstico <span class="arr">→</span></a>
+  </div>
+</section>
+</main>
+
+<footer id="foot"></footer>
+
+<script src="productos.js"></script>
+<script src="app.js"></script>
+<script>
+{
+const FORM='https://wearejds.com/es/diagnostico/formulario-laitan';
+// Catálogos: cuando estén listos, cambia false por true y vuelve a aparecer el botón "Ver catálogo completo".
+const CATALOGO=false;
+const form=p=>p?FORM+'?producto='+encodeURIComponent(p.id):FORM;
+const head=document.getElementById('head'),v=document.getElementById('v');
+const badge=p=>`<span class="badge">MOQ ${esc(p.moq||'a consultar')}</span>`;
+const pic=(p,t)=>p.fotos&&p.fotos[t]?`<img src="${esc(p.fotos[t])}" alt="${esc(p.name)}" loading="lazy">`:art(p.art,t,p.name);
+const card=p=>`<a class="card pc" href="#p-${esc(p.id)}"><div class="pic">${pic(p,0)}</div><div class="tx">${badge(p)}<h3>${esc(p.name)}</h3><p>${esc(p.line)}</p><span class="more">Ver producto <span class="arr">→</span></span></div></a>`;
+const catCard=c=>{const n=P.filter(p=>p.cat===c.id).length;return `<a class="card pc" href="#c-${c.id}"><div class="pic">${c.foto?`<img src="${esc(c.foto)}" alt="${esc(c.name)}" loading="lazy">`:art(c.art,0,c.name)}</div><div class="tx"><h3>${esc(c.name)}</h3><p>${esc(c.line)}</p>${c.moq?`<span class="badge">MOQ ${esc(c.moq.toLowerCase())}</span>`:''}<span class="more">${n} ${n===1?'producto':'productos'} <span class="arr">→</span></span></div></a>`};
+const tabs=id=>`<nav class="tabs" aria-label="Categorías"><a href="categorias.html#" class="${id?'':'on'}">Todas</a>${CATS.map(c=>`<a href="#c-${c.id}" class="${c.id===id?'on':''}">${esc(c.name)}</a>`).join('')}</nav>`;
+const sample=typeof EJEMPLO!=='undefined'&&EJEMPLO?'<p class="note" style="margin-top:22px">Productos y fichas de ejemplo, pendientes de reemplazar por los reales.</p>':'';
+const strip=`<div class="strip reveal zoom"><div class="ph"><img src="img/empaques.jpg" alt="Cajas de empaque premium diseñadas para la marca de un cliente" loading="lazy"></div><div class="tx"><p class="kicker">Tu marca, no la de la fábrica</p><h2>También diseñamos tu empaque</h2><p>Logo, color, etiqueta, manual y caja. Nuestro equipo de diseño lo prepara y la fábrica lo produce junto con tu pedido.</p><p><span class="moqbig dark"><b>MOQ</b>Desde 2.000 unidades</span></p><p><a class="cta white" href="${FORM}">Quiero mi marca propia <span class="arr">→</span></a></p></div></div>`;
+function all(){
+  head.innerHTML=`<p class="kicker">Lo que ya hemos fabricado</p><h1>Categorías y productos</h1><p class="lead">Estas son las categorías en las que tenemos fábricas aliadas y prioridad de producción. Entra a una para ver productos y cantidades mínimas.</p>`;
+  v.innerHTML=`<div class="grid cats" data-s>${CATS.map(catCard).join('')}</div><p class="note" style="margin-top:22px">¿Tu producto es distinto? Cuéntanos en el formulario y lo evaluamos.</p>${strip}${sample}`;
+}
+function cat(c){
+  head.innerHTML=`<div class="crumbs"><a href="index.html">Inicio</a> / <a href="categorias.html#">Categorías</a> / ${esc(c.name)}</div><h1>${esc(c.name)}</h1><p class="lead">${esc(c.desc||c.line)}</p>
+  <div class="acts" style="margin-top:22px"><a class="cta" href="${FORM}?categoria=${c.id}">Aplica para trabajar con Laitan <span class="arr">→</span></a>${CATALOGO&&c.catalogo?`<a class="cta ghost" href="${esc(c.catalogo)}" target="_blank" rel="noopener">Ver catálogo completo ↗</a>`:''}${c.moq?`<span class="moqbig"><b>MOQ</b>${esc(c.moq)}</span>`:''}</div>${tabs(c.id)}`;
+  const list=P.filter(p=>p.cat===c.id);
+  v.innerHTML=`<p class="note" style="margin-bottom:18px">Algunos de los productos que ya fabricamos en esta categoría. El MOQ es la cantidad mínima por pedido con tu logo.</p>
+  <div class="grid" data-s>${list.map(card).join('')||'<p class="note">Pronto subiremos productos de esta categoría.</p>'}</div>
+  <div class="interes reveal zoom"><div><h2>¿Te interesa esta categoría?</h2><p>Fabricamos más de lo que ves aquí. Aplica y cuéntanos qué producto quieres fabricar.</p></div>
+  <div class="acts"><a class="cta white" href="${FORM}?categoria=${c.id}">Aplica para trabajar con nosotros <span class="arr">→</span></a>${CATALOGO&&c.catalogo?`<a class="cta line" href="${esc(c.catalogo)}" target="_blank" rel="noopener">Ver catálogo completo ↗</a>`:''}</div></div>${sample}`;
+}
+function prod(p){
+  const c=CATS.find(x=>x.id===p.cat),n=p.fotos&&p.fotos.length?p.fotos.length:1,ix=[...Array(n).keys()];
+  head.innerHTML=`<div class="crumbs"><a href="index.html">Inicio</a> / <a href="categorias.html#">Categorías</a> / <a href="#c-${c.id}">${esc(c.name)}</a> / ${esc(p.name)}</div>
+  <div class="prod"><div class="reveal left"><div class="gal" id="gal">${ix.map(t=>`<div data-zoom>${pic(p,t)}</div>`).join('')}</div>
+  ${n>1?`<div class="thumbs">${ix.map(t=>`<button type="button" aria-label="Foto ${t+1}" data-i="${t}" class="${t?'':'on'}">${pic(p,t)}</button>`).join('')}</div>`:''}</div>
+  <div class="reveal right">${badge(p)}<h1>${esc(p.name)}</h1><p class="lead">${esc(p.desc)}</p>
+  <table class="spec"><tbody><tr><th>Cantidad mínima (MOQ)</th><td><strong>${esc(p.moq||'A consultar')}</strong></td></tr>${p.specs.map(([k,x])=>`<tr><th>${esc(k)}</th><td>${esc(x)}</td></tr>`).join('')}</tbody></table>
+  <div class="brand"><strong>Lo fabricamos con tu marca:</strong> logo, color, etiqueta y empaque. La foto muestra un producto que ya fabricamos; el tuyo se desarrolla a tu medida.</div>
+  <div class="acts"><a class="cta" href="${form(p)}">Aplica para trabajar con nosotros <span class="arr">→</span></a>${CATALOGO&&c.catalogo?`<a class="cta ghost" href="${esc(c.catalogo)}" target="_blank" rel="noopener">Ver catálogo completo ↗</a>`:''}${p.pdf?`<a class="cta ghost" href="${esc(p.pdf)}">Descargar ficha PDF</a>`:''}<a class="cta ghost" href="#c-${c.id}">← ${esc(c.name)}</a></div>
+  <p class="note" style="margin-top:14px">Recomendado desde US$10.000 en mercancía. La cotización depende de la cantidad, tu marca y el envío; te la enviamos después del diagnóstico.</p></div></div>`;
+  const others=P.filter(x=>x.cat===p.cat&&x.id!==p.id);
+  v.innerHTML=(others.length?`<h2 class="reveal" style="margin-bottom:24px">Más de ${esc(c.name)}</h2><div class="grid" data-s>${others.map(card).join('')}</div>`:`<a class="cta ghost" href="categorias.html#">← Ver todas las categorías</a>`)+sample;
+  const g=document.getElementById('gal'),tb=head.querySelectorAll('.thumbs button');
+  tb.forEach(b=>b.addEventListener('click',()=>{g.scrollTo({left:g.clientWidth*+b.dataset.i,behavior:'smooth'})}));
+  g.addEventListener('scroll',()=>{const i=Math.round(g.scrollLeft/g.clientWidth);tb.forEach((x,k)=>x.classList.toggle('on',k===i))},{passive:true});
+}
+function route(){
+  const h=location.hash.slice(1);let c,p;
+  if(h.startsWith('c-')&&(c=CATS.find(x=>x.id===h.slice(2)))){cat(c);document.title=c.name+' | Laitan'}
+  else if(h.startsWith('p-')&&(p=P.find(x=>x.id===h.slice(2)))){prod(p);document.title=p.name+' | Laitan'}
+  else{all();document.title='Categorías y productos | Suzhou Laitan International Trade'}
+  document.querySelectorAll('[data-s]').forEach(g=>[...g.children].forEach((el,i)=>{el.classList.add('reveal');el.style.setProperty('--i',i)}));
+  scrollTo(0,0);laitanObserve();
+}
+addEventListener('hashchange',route);route();
+}
+</script>
+
+</body>
+</html>

@@ -3,214 +3,660 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Laitan | Suzhou Laitan International Trade · Tu socio en China</title>
-<meta name="description" content="Suzhou Laitan International Trade (Laitan) es tu socio en China: desarrollamos tu producto y tu marca directamente con fábricas, con control de calidad y software propio con IA.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Suzhou Laitan International Trade", "alternateName": ["Laitan", "Suzhou Laitan", "Laitan International Trade"], "description": "Socio en China para importar y desarrollar marca propia: sourcing, desarrollo de producto, control de calidad y seguimiento de pedidos.", "email": "joselopez@joseduardols.com", "address": {"@type": "PostalAddress", "addressLocality": "Suzhou", "addressCountry": "CN"}, "founder": [{"@type": "Person", "name": "José López"}, {"@type": "Person", "name": "Yuqi"}], "areaServed": ["EC", "CO", "MX", "ES", "CL", "US"]}</script>
+<title>Laitan | Suzhou Laitan International Trade · Tu exportador en China</title>
+<meta name="claude:search" content="Sitio web de Laitan, exportador en China que fabrica productos con la marca del cliente. Página principal con proceso en seis pasos, garantía, portal de clientes en negro y dorado, galería de contenedores, casos y preguntas frecuentes. Incluye catálogo por categorías, casos y página de la empresa.">
+<meta name="description" content="Suzhou Laitan International Trade (Laitan) fabrica tu producto con tu marca directo en China, a precio de fábrica, y lo exporta a tu país. Control de calidad y portal privado para seguir tu pedido.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Suzhou Laitan International Trade", "alternateName": ["Laitan", "Suzhou Laitan", "Laitan International Trade", "苏州莱坦国际贸易有限公司"], "description": "Exportador en China para importar y desarrollar marca propia: sourcing, desarrollo de producto, control de calidad y seguimiento de pedidos.", "email": "joselopez@joseduardols.com", "address": {"@type": "PostalAddress", "addressLocality": "Suzhou", "addressRegion": "Jiangsu", "addressCountry": "CN"}, "founder": [{"@type": "Person", "name": "José López"}, {"@type": "Person", "name": "Yuqi"}], "areaServed": ["EC", "CO", "MX", "ES", "CL", "US"]}</script>
 <!-- META PIXEL: pegar aquí el código del Pixel de Meta [PENDIENTE: ID del Pixel] -->
 <script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
 <style>
-/* VOICE: sobrio, seguro y cercano; José da la cara.
-   IDEA: la ruta de un pedido, de la fábrica en China a tu negocio (el arco punteado del logo).
-   PICTURE: fotos reales de José en ferias y fábricas, con el arco de ruta como hilo conductor.
-   COLOUR and TYPE: blanco + azul marino #0E2A5C + azul Laitan #1E4FD8; Sora para títulos, Inter para texto.
-   LAYOUT: VSL de una sola columna para celular, con bandas de ancho completo y un CTA en cada parada. */
-:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#0B1324);--mist:light-dark(#F6F7FB,#111B33);--ink:light-dark(#0B1530,#EEF2FA);--muted:light-dark(#4A5468,#A9B4C8);--navy:#0E2A5C;--blue:light-dark(#1E4FD8,#7FA8FF);--line:light-dark(#E3E7EF,#22304F);--card:light-dark(#FFFFFF,#14203B)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Sora,Inter,sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,4vw,42px)}h3{font-size:19px;line-height:1.25}
-p{margin:0}.wrap{max-width:1180px;margin:0 auto}.band{padding:clamp(48px,7vw,88px) max(5vw,18px)}.mist{background:var(--mist)}
-.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:62ch}
-.cta{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--navy);color:#fff;font:600 16px Inter,sans-serif;text-decoration:none;transition:background .2s}
-.cta:hover{background:#1E4FD8}.cta:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #7FA8FF;outline-offset:3px}
-.note{font-size:14px;color:var(--muted)}html{scroll-behavior:smooth;scroll-padding-top:72px}
-.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js .reveal.in{opacity:1;transform:none}
-.pattern{background-color:var(--mist);background-image:radial-gradient(circle,light-dark(rgba(14,42,92,.10),rgba(127,168,255,.12)) 1.1px,transparent 1.4px);background-size:22px 22px;position:relative;overflow:hidden}
-.pattern>.arcs{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.pattern>.wrap{position:relative}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* ---------- Portada ---------- */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 520px at 85% -10%,rgba(127,168,255,.28),transparent 60%),var(--bg);padding-top:clamp(36px,5vw,72px)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(14,42,92,.10) 1.1px,transparent 1.4px);background-size:22px 22px;-webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,4vw,56px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500;box-shadow:0 8px 20px -16px rgba(14,42,92,.6)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#1FB36B;box-shadow:0 0 0 0 rgba(31,179,107,.6);animation:pulse 2s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 10px rgba(31,179,107,0)}}
+.hero h1{margin:20px 0 18px}
+.hero h1 em{font-style:normal;color:var(--blue);position:relative;white-space:nowrap}
+.hero h1 em svg{position:absolute;left:0;right:0;bottom:-.16em;width:100%;height:.28em;overflow:visible}
+.hero h1 em path{fill:none;stroke:var(--sky);stroke-width:5;stroke-linecap:round;stroke-dasharray:320;stroke-dashoffset:320;animation:draw 1.2s .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.acts{display:flex;gap:14px 18px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.video{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:16/10;background:var(--navy);box-shadow:0 50px 80px -46px rgba(14,42,92,.7),0 0 0 1px var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vwrap{position:relative}
+.vwrap .tagv{position:absolute;left:18px;top:-16px;z-index:2;background:var(--navy);color:#fff;font:600 13px Inter;padding:7px 14px;border-radius:999px;display:inline-flex;gap:8px;align-items:center}
+.vwrap .tagv b{width:8px;height:8px;border-radius:50%;background:#FF5A5A;animation:pulse2 1.6s infinite}
+@keyframes pulse2{50%{opacity:.25}}
+/* Ruta fábrica → tu negocio */
+.hero .route{display:block;position:relative;margin-top:clamp(34px,5vw,60px)}
+.route svg{width:100%;height:auto;display:block;overflow:visible}
+.route .dash{fill:none;stroke:var(--blue);stroke-width:2.5;stroke-dasharray:2 11;stroke-linecap:round}
+.route text{font:600 14px Inter,sans-serif;fill:var(--ink)}.route text.s{font-weight:400;fill:var(--muted);font-size:13px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.route text{font-size:40px}.route text.s{display:none}}
+
+/* ---------- Portada: fotos ---------- */
+.ticks{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;font-weight:500;color:var(--muted)}
+.ticks li{display:inline-flex;align-items:center;gap:7px}.ticks li::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-9'/%3E%3C/svg%3E") center/10px no-repeat}
+.collage{position:relative;padding:0 0 9% 0}
+.collage figure{margin:0;overflow:hidden}
+.collage .c1{border-radius:26px;aspect-ratio:4/3;box-shadow:0 50px 80px -46px rgba(14,42,92,.7)}
+.collage .c1 img{width:100%;height:100%;object-fit:cover}
+.collage .c2{position:absolute;left:-6%;bottom:0;width:38%;aspect-ratio:1/1;border-radius:22px;border:6px solid #fff;box-shadow:0 30px 50px -28px rgba(14,42,92,.7);animation:float 6s ease-in-out infinite}
+.collage .c2 img{width:100%;height:100%;object-fit:cover}
+.tagc{position:absolute;background:#fff;border-radius:16px;padding:12px 16px;font-size:13px;line-height:1.35;box-shadow:0 24px 40px -24px rgba(14,42,92,.7);border:1px solid var(--line)}
+.tagc b{display:block;font:600 11px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:2px}
+.tagc.t1{right:-3%;top:8%;max-width:230px;animation:float 7s ease-in-out -2s infinite}
+.tagc.t2{right:6%;bottom:3%;display:flex;align-items:center;gap:8px;font-weight:600;animation:float 5.5s ease-in-out -1s infinite}
+.tagc.t2 i{width:10px;height:10px;border-radius:50%;background:#1FB36B}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:900px){.collage .c2{left:0}.tagc.t1{right:0}}
+
+/* ---------- Marcas ---------- */
+.brands{padding:clamp(30px,4vw,46px) 0;border-bottom:1px solid var(--line);text-align:center}
+.brands .kicker{margin-bottom:20px;color:var(--muted)}
+.brands .marquee>div{gap:clamp(40px,6vw,84px);align-items:center;animation-duration:32s}
+.bm{font-family:Sora,sans-serif;font-weight:600;font-size:clamp(22px,2.6vw,30px);color:var(--navy);opacity:.62;white-space:nowrap;line-height:1;transition:opacity .3s}
+.bm:hover{opacity:1}
+.bm.b1{font-style:italic;letter-spacing:-.01em}.bm.b2{letter-spacing:-.03em;font-weight:500}.bm.b3{letter-spacing:.16em;font-size:clamp(18px,2.1vw,24px)}.bm.b4{letter-spacing:.04em}.bm.b5{letter-spacing:-.02em;font-style:italic}.bm.b6{letter-spacing:.22em}
+.brands .note{margin-top:18px;font-size:12px;padding-inline:18px}
+
+/* ---------- Todo en uno ---------- */
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);text-align:center}
+.trio article{display:grid;gap:12px;justify-items:center;align-content:start;padding:8px}
+.trio p{color:var(--muted);max-width:34ch}
+.badge3{width:112px;height:112px;display:grid;place-items:center;color:#fff;margin-bottom:8px;transition:transform .6s cubic-bezier(.2,.8,.2,1);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='98.0,50.0 96.7,53.1 93.6,55.7 90.4,58.0 88.6,60.4 89.0,63.2 90.7,66.8 92.0,70.7 91.6,74.0 88.9,76.0 84.9,76.8 81.0,77.1 78.3,78.3 77.1,81.0 76.8,84.9 76.0,88.9 74.0,91.6 70.7,92.0 66.8,90.7 63.2,89.0 60.4,88.6 58.0,90.4 55.7,93.6 53.1,96.7 50.0,98.0 46.9,96.7 44.3,93.6 42.0,90.4 39.6,88.6 36.8,89.0 33.2,90.7 29.3,92.0 26.0,91.6 24.0,88.9 23.2,84.9 22.9,81.0 21.7,78.3 19.0,77.1 15.1,76.8 11.1,76.0 8.4,74.0 8.0,70.7 9.3,66.8 11.0,63.2 11.4,60.4 9.6,58.0 6.4,55.7 3.3,53.1 2.0,50.0 3.3,46.9 6.4,44.3 9.6,42.0 11.4,39.6 11.0,36.8 9.3,33.2 8.0,29.3 8.4,26.0 11.1,24.0 15.1,23.2 19.0,22.9 21.7,21.7 22.9,19.0 23.2,15.1 24.0,11.1 26.0,8.4 29.3,8.0 33.2,9.3 36.8,11.0 39.6,11.4 42.0,9.6 44.3,6.4 46.9,3.3 50.0,2.0 53.1,3.3 55.7,6.4 58.0,9.6 60.4,11.4 63.2,11.0 66.8,9.3 70.7,8.0 74.0,8.4 76.0,11.1 76.8,15.1 77.1,19.0 78.3,21.7 81.0,22.9 84.9,23.2 88.9,24.0 91.6,26.0 92.0,29.3 90.7,33.2 89.0,36.8 88.6,39.6 90.4,42.0 93.6,44.3 96.7,46.9'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='98.0,50.0 96.7,53.1 93.6,55.7 90.4,58.0 88.6,60.4 89.0,63.2 90.7,66.8 92.0,70.7 91.6,74.0 88.9,76.0 84.9,76.8 81.0,77.1 78.3,78.3 77.1,81.0 76.8,84.9 76.0,88.9 74.0,91.6 70.7,92.0 66.8,90.7 63.2,89.0 60.4,88.6 58.0,90.4 55.7,93.6 53.1,96.7 50.0,98.0 46.9,96.7 44.3,93.6 42.0,90.4 39.6,88.6 36.8,89.0 33.2,90.7 29.3,92.0 26.0,91.6 24.0,88.9 23.2,84.9 22.9,81.0 21.7,78.3 19.0,77.1 15.1,76.8 11.1,76.0 8.4,74.0 8.0,70.7 9.3,66.8 11.0,63.2 11.4,60.4 9.6,58.0 6.4,55.7 3.3,53.1 2.0,50.0 3.3,46.9 6.4,44.3 9.6,42.0 11.4,39.6 11.0,36.8 9.3,33.2 8.0,29.3 8.4,26.0 11.1,24.0 15.1,23.2 19.0,22.9 21.7,21.7 22.9,19.0 23.2,15.1 24.0,11.1 26.0,8.4 29.3,8.0 33.2,9.3 36.8,11.0 39.6,11.4 42.0,9.6 44.3,6.4 46.9,3.3 50.0,2.0 53.1,3.3 55.7,6.4 58.0,9.6 60.4,11.4 63.2,11.0 66.8,9.3 70.7,8.0 74.0,8.4 76.0,11.1 76.8,15.1 77.1,19.0 78.3,21.7 81.0,22.9 84.9,23.2 88.9,24.0 91.6,26.0 92.0,29.3 90.7,33.2 89.0,36.8 88.6,39.6 90.4,42.0 93.6,44.3 96.7,46.9'/%3E%3C/svg%3E") center/contain no-repeat}
+.badge3 svg{width:46px;height:46px}
+.badge3.k1{background:var(--blue)}.badge3.k2{background:var(--navy)}.badge3.k3{background:var(--sky);color:var(--navy)}
+.trio article:hover .badge3{transform:rotate(20deg) scale(1.06)}.trio article:hover .badge3 svg{transform:rotate(-20deg);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+@media(max-width:820px){.trio{grid-template-columns:1fr}}
+
+/* ---------- Comparativa ---------- */
+.cmp{background:#081A3C;color:#fff;position:relative;overflow:hidden}
+.cmp::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;pointer-events:none}
+.cmp .wrap{position:relative}
+.vs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:1040px;margin:0 auto}
+.vs .col{border-radius:24px;padding:26px}
+.vs .us{background:var(--blue);box-shadow:0 40px 80px -40px rgba(30,79,216,.9)}
+.vs .them{background:#EEF1F7;color:var(--ink)}
+.vs .ttl{height:74px;display:grid;place-items:center;margin-bottom:12px}.vs .ttl svg{width:130px}.vs .ttl h3{font-size:26px}
+.vs ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.vs li{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:12px;font-weight:500}
+.vs .us li{background:rgba(8,26,60,.34);border-left:3px solid #FFD25A}
+.vs .them li{background:#DEE3EE;color:#4A5468}
+.vs li::before{content:"";flex:0 0 20px;height:20px;background:center/contain no-repeat}
+.vs .us li::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFD25A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-11'/%3E%3C/svg%3E")}
+.vs .them li::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238A93A6' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E")}
+.chain{max-width:1040px;margin:clamp(36px,5vw,64px) auto 0;display:grid;gap:14px}
+.chain .row{display:grid;grid-template-columns:170px 1fr;gap:16px;align-items:center;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px 18px;background:rgba(255,255,255,.03)}
+.chain .lab{font:600 13px Inter;letter-spacing:.08em;text-transform:uppercase;color:#9FB2DA}
+.chain .new{border-color:rgba(127,168,255,.6);background:rgba(30,79,216,.22)}.chain .new .lab{color:#fff}
+.nodes{display:flex;align-items:center;gap:0;flex-wrap:nowrap;min-width:0}
+.nodes b{flex:0 0 auto;font-weight:600;font-size:14px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.08);white-space:nowrap}
+.nodes b.end{background:#fff;color:var(--navy)}.nodes b.lt{background:var(--blue)}
+.nodes i{flex:1 1 20px;min-width:16px;height:2px;position:relative;font:600 11px Inter;font-style:normal;color:#FF9C9C;text-align:center;line-height:0;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.45) 0 4px,transparent 4px 10px);background-size:200% 100%;animation:flow 1.4s linear infinite}
+.nodes i:not(:empty){line-height:1;height:auto;background:none;display:grid;justify-items:center}
+.nodes i:not(:empty)::after{content:"";display:block;width:100%;height:2px;margin-top:3px;background:repeating-linear-gradient(90deg,rgba(255,156,156,.6) 0 4px,transparent 4px 10px)}
+.new .nodes i{background-image:repeating-linear-gradient(90deg,#7FA8FF 0 4px,transparent 4px 10px)}
+@keyframes flow{to{background-position:-20px 0}}
+.chain .note{text-align:center;color:#C9D6F2;margin-top:8px}
+@media(max-width:820px){.vs{grid-template-columns:1fr}.chain .row{grid-template-columns:1fr}.nodes{flex-wrap:wrap;gap:6px}.nodes i{flex:0 0 18px}.nodes b{font-size:13px;padding:7px 11px}}
+
+/* ---------- Portal: documentos y mensajes ---------- */
+.pan2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:clamp(28px,4vw,48px)}
+.pan{border:1px solid rgba(255,255,255,.1);background:#0B2049;border-radius:18px;padding:22px}
+.pan h4{font:600 13px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 14px;display:flex;justify-content:space-between}
+.pan h4 span{color:#8FA3CF;letter-spacing:0;text-transform:none;font-weight:400}
+.doc{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.07);font-size:14px;color:#DDE6FA}
+.doc svg{width:18px;height:18px;color:var(--gold);flex:0 0 auto}.doc em{margin-left:auto;font-style:normal;font-size:12px;color:#9FB2DA}
+.msg{max-width:84%;padding:10px 14px;border-radius:14px;font-size:14px;margin-top:10px;background:#12306A;color:#DDE6FA}
+.msg.me{margin-left:auto;background:rgba(127,168,255,.16);border:1px solid rgba(127,168,255,.3)}
+.msg small{display:block;font-size:11px;color:#9FB2DA;margin-bottom:2px}
+.pan.wa{padding:0;overflow:hidden;background:#EFE7DD;border-color:rgba(255,255,255,.18);display:flex;flex-direction:column}
+.wah{display:flex;align-items:center;gap:12px;background:#008069;color:#fff;padding:12px 16px}
+.wah .av{width:38px;height:38px;border-radius:50%;background:#fff;color:#008069;display:grid;place-items:center;font:600 16px Sora,sans-serif}
+.wah b{display:block;font-size:15px;line-height:1.2}.wah small{font-size:12px;opacity:.85}.wah em{margin-left:auto;font-style:normal;font-size:12px;opacity:.8}
+.wab{padding:14px 16px 18px;flex:1;background-image:radial-gradient(circle,rgba(0,0,0,.05) 1px,transparent 1.3px);background-size:18px 18px}
+.wa .msg{background:#fff;color:#111B21;border:0;border-radius:0 10px 10px 10px;box-shadow:0 1px 1px rgba(0,0,0,.13);padding:8px 10px 6px 12px;margin-top:8px;width:fit-content}
+.wa .msg.me{background:#D9FDD3;border:0;border-radius:10px 0 10px 10px}
+.wa .msg time{display:block;text-align:right;font-size:11px;color:#667781;margin-top:2px}.wa .msg time span{color:#53BDEB;letter-spacing:-3px}
+@media(max-width:820px){.pan2{grid-template-columns:1fr}.portal .shot img{height:170px!important;object-fit:cover;object-position:12% 0}.hero h1{line-height:1.16}.hero .route{display:none}}
+
+.moqchip{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--navy);color:#fff;justify-self:start}
+.chartx{font-size:13px;color:var(--muted);background:var(--mist);border-radius:12px;padding:10px 12px}
+
+
+/* ---------- Fondos con vida ---------- */
+.lively,.dotbg,.gridbg{position:relative;isolation:isolate}
+.lively::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(620px 380px at 8% 0,rgba(127,168,255,.26),transparent 70%),radial-gradient(560px 360px at 96% 100%,rgba(30,79,216,.14),transparent 70%);pointer-events:none}
+.lively::after,.dotbg::after{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(circle,rgba(14,42,92,.11) 1.1px,transparent 1.4px);background-size:22px 22px;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,transparent 30%,#000 100%);mask-image:radial-gradient(ellipse at 50% 40%,transparent 30%,#000 100%);pointer-events:none}
+.gridbg::after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(14,42,92,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(14,42,92,.055) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(#000,transparent 90%);mask-image:linear-gradient(#000,transparent 90%);pointer-events:none}
+main>section:not(.stats):not(.cmp):not(.portal):not(.apply):not(.hero):not(.brands){border-top:1px solid var(--line)}
+.trio article{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px 24px 28px!important;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.trio article:hover{transform:translateY(-6px);box-shadow:0 30px 50px -34px rgba(14,42,92,.55);border-color:var(--sky)}
+.design{margin-top:22px;border-radius:24px;background:var(--navy);color:#fff;padding:clamp(24px,3.4vw,40px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(20px,3vw,44px);align-items:center;position:relative;overflow:hidden}
+.design::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
+.design>*{position:relative}
+.design .kicker{color:var(--sky)}.design h3{font-size:clamp(22px,2.4vw,28px);margin:10px 0}.design>div>p:last-child{color:#C9D6F2}
+.design ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.design li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:18px;display:grid;gap:6px;align-content:start;transition:background .3s,transform .3s}
+.design li:hover{background:rgba(127,168,255,.2);transform:translateY(-4px)}
+.design li b{font:600 17px Sora,sans-serif}.design li span{font-size:14px;color:#C9D6F2}
+@media(max-width:900px){.design{grid-template-columns:1fr}.design ul{grid-template-columns:1fr}}
+
+/* ---------- Líneas deslizables ---------- */
+.railhead{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:end;margin-bottom:clamp(22px,3vw,36px)}
+.railnav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.railnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;cursor:pointer;color:var(--ink);transition:all .25s}
+.railnav button:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px max(5vw,18px,calc((100vw - 1180px)/2)) 26px;margin-inline:calc(-1*max(5vw,18px));scroll-padding-inline:max(5vw,18px,calc((100vw - 1180px)/2))}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{flex:0 0 min(300px,78vw);scroll-snap-align:start;min-width:0}
+.rc{overflow:hidden;display:flex!important;flex-direction:column}
+.rc .pic{aspect-ratio:4/3}.rc .tx{padding:18px 20px 22px;display:grid;gap:6px}.rc .tx p{color:var(--muted);font-size:15px}
+.rc.allc{background:var(--blue);color:#fff;border-color:var(--blue);justify-content:space-between;padding:26px;font:600 24px/1.15 Sora,sans-serif;min-height:260px}
+.rc.allc b{font-size:34px;align-self:flex-end;transition:transform .3s}.rc.allc:hover b{transform:translateX(8px)}
+.rail.conts{columns:auto}
+.rail.conts figure{flex:0 0 auto;height:clamp(260px,30vw,380px);margin:0;border-radius:18px}
+.rail.conts img{height:100%;width:auto;max-width:none}
+
+/* ---------- Cifras ---------- */
+.stats{background:var(--navy);color:#fff;padding-block:clamp(40px,5vw,64px);position:relative;overflow:hidden}
+.stats::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.09) 1.1px,transparent 1.4px);background-size:22px 22px;pointer-events:none}
+.stats .wrap{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{padding:22px;border:1px solid rgba(255,255,255,.14);border-radius:20px;background:rgba(255,255,255,.04);position:relative;overflow:hidden;transition:background .3s,transform .3s}
+.stat:hover{background:rgba(127,168,255,.14);transform:translateY(-4px)}
+.stat svg{width:26px;height:26px;color:var(--sky);margin-bottom:14px}
+.stat b{display:block;font:600 clamp(32px,4vw,52px)/1 Sora,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:10px;color:#C9D6F2;font-size:15px;max-width:24ch}
+.stat i{position:absolute;left:0;bottom:0;height:4px;width:0;background:linear-gradient(90deg,var(--blue),var(--sky));transition:width 1.8s cubic-bezier(.2,.7,.2,1) .3s}
+.stat.in i{width:var(--w)}
+@media(max-width:820px){.stats .wrap{grid-template-columns:repeat(2,1fr);gap:10px}.stat{padding:16px}}
+
+/* ---------- Categorías ---------- */
+.catgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.catgrid a{grid-column:span 2;overflow:hidden;position:relative}
+.catgrid a:nth-child(-n+2){grid-column:span 3}
+.catgrid .pic{aspect-ratio:4/3}.catgrid a:nth-child(-n+2) .pic{aspect-ratio:16/9}
+.catgrid .tx{padding:18px 22px 22px;display:grid;gap:6px}.catgrid .tx p{color:var(--muted);font-size:15px}
+@media(max-width:820px){.catgrid{grid-template-columns:1fr 1fr}.catgrid a,.catgrid a:nth-child(-n+2){grid-column:span 1}.catgrid a:first-child{grid-column:span 2}.catgrid .pic,.catgrid a:nth-child(-n+2) .pic{aspect-ratio:4/3}.catgrid .tx{padding:14px 16px 18px}}
+
+/* ---------- Proceso ---------- */
+.proc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:start}
+.steps{list-style:none;margin:0;padding:0;position:relative}
+.steps::before,.steps::after{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:2px;background:var(--line)}
+.steps::after{background:linear-gradient(var(--blue),var(--sky));bottom:auto;height:calc((100% - 44px)*var(--p,0));transition:height .2s linear}
+.step{position:relative;display:grid;grid-template-columns:44px 1fr;gap:18px;padding-bottom:26px}
+.step:last-child{padding-bottom:0}
+.dot{position:relative;z-index:1;width:44px;height:44px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;font:600 16px Sora,sans-serif;color:var(--muted);transition:background .4s,color .4s,border-color .4s,transform .4s}
+.step.on .dot{background:var(--blue);border-color:var(--blue);color:#fff;transform:scale(1.08)}
+.step h3{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:6px}
+.time{font:600 13px Inter;color:var(--blue);background:rgba(30,79,216,.09);padding:3px 10px;border-radius:999px;letter-spacing:0}
+.step p{color:var(--muted)}
+/* Gráfico de tiempos */
+.chart{position:sticky;top:96px;padding:26px 26px 22px}
+.chart h3{margin-bottom:4px}
+.bars{display:grid;gap:16px;margin-top:22px}
+.bar .lab{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:6px}.bar .lab b{font-weight:600}.bar .lab span{color:var(--muted);font-variant-numeric:tabular-nums}
+.track{height:12px;border-radius:999px;background:var(--mist);position:relative;overflow:hidden}
+.track i,.track u{position:absolute;left:0;top:0;bottom:0;border-radius:999px;width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.track u{background:rgba(127,168,255,.45)}.track i{background:var(--blue)}
+.in .track u{width:var(--max);transition-delay:.25s}.in .track i{width:var(--min)}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:10px;font-variant-numeric:tabular-nums}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:14px}.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--blue)}.legend span+span::before{background:rgba(127,168,255,.55)}
+@media(max-width:900px){.proc{grid-template-columns:minmax(0,1fr)}.chart{position:static}}
+
+/* ---------- Garantía ---------- */
+.guar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:28px;overflow:hidden;background:var(--navy);color:#fff}
+.guar .tx{padding:clamp(28px,4vw,56px);display:grid;gap:18px;align-content:center}
+.guar .kicker{color:var(--sky)}
+.guar ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:14px}
+.guar li{display:grid;grid-template-columns:28px 1fr;gap:12px;color:#DDE6FA}
+.guar li svg{width:26px;height:26px}
+.guar .ph{min-height:320px;position:relative}.guar .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.seal{position:absolute;right:22px;bottom:22px;width:124px;height:124px}.seal text{transform-origin:60px 60px;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:820px){.guar{grid-template-columns:minmax(0,1fr)}.guar .ph{min-height:240px}}
+
+/* ---------- Portal de clientes (premium) ---------- */
+.portal{--gold:#7FA8FF;background:#081A3C;color:#FFFFFF;position:relative;overflow:hidden;padding-block:clamp(56px,7vw,96px)}
+.portal::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 480px at 50% 0,rgba(127,168,255,.20),transparent 65%),radial-gradient(700px 400px at 90% 70%,rgba(127,168,255,.08),transparent 70%);pointer-events:none}
+.portal::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000,transparent 75%);pointer-events:none}
+.portal .wrap{position:relative;z-index:1}
+.portal .top{text-align:center;display:grid;gap:18px;justify-items:center;max-width:860px;margin:0 auto clamp(36px,5vw,64px)}
+.vip{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border-radius:999px;border:1px solid rgba(127,168,255,.5);color:var(--gold);font:600 13px Inter;letter-spacing:.16em;text-transform:uppercase;background:rgba(127,168,255,.06)}
+.vip svg{width:16px;height:16px}
+.portal h2{font-size:clamp(32px,5vw,60px);color:#fff}
+.portal h2 span{background:linear-gradient(100deg,#FFFFFF,#9DBBFF 45%,#5F8DF5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.portal .lead{color:#C9D6F2;margin-inline:auto}
+.shot{position:relative;border-radius:18px;padding:1px;background:linear-gradient(140deg,rgba(127,168,255,.9),rgba(127,168,255,.08) 35%,rgba(127,168,255,.5));box-shadow:0 80px 140px -60px rgba(127,168,255,.35),0 40px 80px -40px #000}
+.shot .frame{border-radius:17px;overflow:hidden;background:#0B2049}
+.shot .barr{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#0E2A5C;border-bottom:1px solid rgba(255,255,255,.07)}
+.shot .barr i{width:10px;height:10px;border-radius:50%;background:#2B4A8C}
+.shot .barr span{margin-left:10px;font-size:12px;color:#9FB2DA;background:#081A3C;border-radius:6px;padding:3px 12px;display:inline-flex;gap:6px;align-items:center}
+.shot img{width:100%;height:auto}
+.js .shot.reveal{transform:perspective(1600px) rotateX(16deg) scale(.92);transform-origin:50% 0;transition-duration:1.3s}
+.js .shot.reveal.in{transform:none}
+/* Etapas en vivo */
+.live{margin:clamp(40px,6vw,80px) auto 0;max-width:1000px}
+.live h3{font:600 clamp(22px,2.6vw,30px)/1.15 Sora;color:#fff;text-align:center;margin-bottom:8px}
+.live>p{text-align:center;color:#C9D6F2;margin-bottom:34px}
+.stages{display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.stages::before,.stages::after{content:"";position:absolute;left:10%;right:10%;top:23px;height:2px;background:rgba(255,255,255,.12)}
+.stages::after{right:auto;width:calc(80%*var(--s,0));background:linear-gradient(90deg,#5F8DF5,#FFFFFF);transition:width .8s cubic-bezier(.2,.7,.2,1);box-shadow:0 0 16px rgba(127,168,255,.7)}
+.stage{position:relative;z-index:1;display:grid;justify-items:center;align-content:start;gap:12px;text-align:center;background:none;border:0;color:#9FB2DA;font:500 14px Inter;cursor:pointer;padding:0 4px}
+.stage b{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#0C2350;border:1px solid rgba(255,255,255,.16);font:600 16px Sora;color:#9FB2DA;transition:all .5s}
+.stage.done b{background:var(--blue);border-color:var(--blue);color:#fff}
+.stage.now b{background:#0C2350;border-color:var(--gold);color:var(--gold);box-shadow:0 0 0 6px rgba(127,168,255,.14),0 0 30px rgba(127,168,255,.5)}
+.stage.done,.stage.now{color:#FFFFFF}
+.stagebox{margin-top:30px;border:1px solid rgba(127,168,255,.25);background:linear-gradient(180deg,rgba(127,168,255,.07),rgba(255,255,255,.02));border-radius:20px;padding:24px 26px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;min-height:132px}
+.stagebox h4{font:600 19px Sora;margin:0 0 6px;color:#fff}.stagebox p{color:#C9D6F2}
+.stagebox .see{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:300px}
+.stagebox .see span{font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid rgba(127,168,255,.35);color:var(--gold);white-space:nowrap}
+.fade{animation:fade .5s both}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+/* Lo que incluye */
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(40px,6vw,72px)}
+.feat{border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.03);border-radius:20px;padding:24px;display:grid;gap:10px;align-content:start;transition:border-color .35s,transform .35s,background .35s}
+.feat:hover{border-color:rgba(127,168,255,.6);transform:translateY(-5px);background:rgba(127,168,255,.05)}
+.feat svg{width:30px;height:30px;color:var(--gold)}
+.feat h4{font:600 18px Sora;margin:6px 0 0;color:#fff}.feat p{color:#C9D6F2;font-size:15px}
+.duo2{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(48px,7vw,96px)}
+.duo2 h3{font:600 clamp(24px,3vw,36px)/1.12 Sora;color:#fff;margin:14px 0}
+.duo2 p{color:#C9D6F2}
+.duo2 ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}.duo2 li{display:flex;gap:10px;color:#DDE6FA}.duo2 li::before{content:"◆";color:var(--gold);font-size:11px;line-height:26px}
+.pend{text-align:center;margin-top:clamp(48px,7vw,88px);display:grid;gap:18px;justify-items:center}
+.pend p{color:#C9D6F2;max-width:56ch}
+@media(max-width:820px){.feats{grid-template-columns:1fr}.duo2{grid-template-columns:minmax(0,1fr)}.stage span{font-size:11px}.stage b{width:40px;height:40px}.stages::before,.stages::after{top:19px}.stagebox{grid-template-columns:1fr}.stagebox .see{justify-content:flex-start;max-width:none}}
+
+/* ---------- Contenedores ---------- */
+
+.conts figure{overflow:hidden;position:relative;cursor:zoom-in}
+.conts img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.conts figure:hover img{transform:scale(1.05)}
+.conts figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;font-size:14px;font-weight:500;color:#fff;background:linear-gradient(transparent,rgba(5,10,24,.8))}
+.conthead{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end;margin-bottom:clamp(28px,4vw,44px)}
+.conthead .n{font:600 clamp(56px,8vw,104px)/.9 Sora;color:var(--blue);letter-spacing:-.04em}
+.conthead .n+span{display:block;color:var(--muted);font-size:15px;margin-top:6px}
+
+
+/* ---------- Casos ---------- */
+.tauros{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.tauros .big{font:600 clamp(54px,8vw,96px)/1 Sora;color:var(--blue);letter-spacing:-.03em;margin-top:18px}
+.tauros figure{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:1/1;max-width:520px;justify-self:center;width:100%}.tauros figure img{width:100%;height:100%;object-fit:cover}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(32px,5vw,56px)}
+.mini a{padding:22px 24px;display:grid;gap:8px}.mini .w{font-size:13px;font-weight:600;color:var(--blue);letter-spacing:.06em;text-transform:uppercase}.mini p{color:var(--muted);font-size:15px}
+@media(max-width:820px){.tauros,.mini{grid-template-columns:minmax(0,1fr)}}
+.chips span{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:500;white-space:nowrap}
+.chips span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
+
+/* ---------- Preguntas ---------- */
+.faq{margin-top:28px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;font:600 18px/1.3 Sora,sans-serif;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:translateY(-70%) rotate(45deg);transition:transform .3s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 0 22px;color:var(--muted);max-width:68ch}
+.faq details[open] p{animation:fade .4s both}
+
+/* ---------- Formulario ---------- */
+.formbox{background:#fff;color:var(--ink);border-radius:24px;padding:28px;text-align:left;max-width:520px;margin:0 auto;box-shadow:0 40px 80px -40px #000}
+.formbox ol{margin:14px 0 22px;padding-left:20px;color:var(--muted);display:grid;gap:6px}
+.formbox .cta{width:100%}
 </style>
 </head>
 <body>
 
-<style>
-.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px)}
-.logo{display:block;width:116px;height:auto;color:var(--ink)}
-.nav .cta{min-height:44px;padding:0 18px;font-size:15px}
-.links{display:flex;align-items:center;gap:clamp(12px,3vw,28px)}.links>a:not(.cta){color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center}.links>a:not(.cta):hover{color:var(--blue)}
-@media(max-width:520px){.links>a:not(.cta){display:none}}
-</style>
-<header class="nav">
-  <div class="wrap">
-    <a href="#inicio" aria-label="laitan, inicio">
-      <svg class="logo" viewBox="0 0 300 120" role="img" aria-label="laitan">
-        <path d="M44 44 Q150 2 256 44" fill="none" stroke="#1E4FD8" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
-        <circle cx="44" cy="44" r="8" fill="currentColor"/><circle cx="256" cy="44" r="8" fill="#1E4FD8"/>
-        <text x="150" y="112" text-anchor="middle" font-family="Sora,sans-serif" font-weight="600" font-size="80" letter-spacing="-3" fill="currentColor">laitan</text>
-      </svg>
-    </a>
-    <nav class="links"><a href="casos.html">Casos</a><a href="nosotros.html">Sobre nosotros</a><a class="cta" href="https://wearejds.com/es/f/laitan">Aplicar</a></nav>
-  </div>
-</header>
+<header id="nav"></header>
 
-<style>
-.hero{padding-top:clamp(36px,6vw,72px);padding-bottom:clamp(110px,12vw,150px);text-align:center}
-.hero .wrap{max-width:940px}
-.eyebrow{display:inline-block;font-weight:600;font-size:15px;color:var(--blue);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
-.hero h1{font-size:clamp(34px,5.4vw,58px);margin:18px auto 16px;max-width:18ch}
-.hero .lead{margin:0 auto}
-.video{margin:30px auto 26px;aspect-ratio:16/9;border-radius:22px;background:#000;color:#fff;display:grid;place-items:center;text-align:center;padding:0;position:relative;overflow:hidden;box-shadow:0 30px 60px -36px rgba(14,42,92,.6)}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.play{width:76px;height:76px;border-radius:50%;background:#fff;display:grid;place-items:center;margin:0 auto 14px}
-.play::after{content:"";border-left:22px solid #0E2A5C;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
-.hero .acts{display:flex;flex-direction:column;align-items:center;gap:12px}
-</style>
-<section class="band hero pattern" id="inicio">
-  <svg class="arcs" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-40 620 Q420 120 980 420 T1500 260" fill="none" stroke="#1E4FD8" stroke-opacity=".18" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/><path d="M-60 300 Q500 -80 1500 560" fill="none" stroke="#1E4FD8" stroke-opacity=".12" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/><circle cx="420" cy="368" r="6" fill="#1E4FD8" fill-opacity=".25"/><circle cx="980" cy="420" r="6" fill="#1E4FD8" fill-opacity=".25"/></svg>
-  <div class="wrap">
-    <p class="eyebrow">Para dueños de negocio que quieren importar</p>
-    <h1>Deja de revender. Importa directo de fábrica en China.</h1>
-    <p class="lead">Mira el video: te explicamos cómo desarrollamos tu producto y tu marca con fábricas verificadas, paso a paso, con un equipo que está en China.</p>
-    <!-- VSL: Loom -->
-    <div class="video">
-      <iframe src="https://www.loom.com/embed/f03074350b264eba87649e4676cb6d03?hide_owner=true&amp;hide_share=true&amp;hide_title=true&amp;hideEmbedTopBar=true" title="Video: cómo trabajamos en Laitan" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-    </div>
-    <p class="note" style="margin:-10px 0 22px">¿No se reproduce? <a href="https://www.loom.com/share/f03074350b264eba87649e4676cb6d03" style="color:var(--blue)">Míralo en Loom</a></p>
-    <div class="acts">
-      <a class="cta" href="https://wearejds.com/es/f/laitan">Quiero importar con Laitan →</a>
-      <span class="note">Recomendado desde US$10.000 en mercancía</span>
-    </div>
-  </div>
-</section>
-
-<style>
-.stats{padding-top:0;padding-bottom:clamp(24px,4vw,48px)}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,36px);margin-top:calc(-1 * clamp(70px,8vw,100px));position:relative;box-shadow:0 30px 60px -40px rgba(14,42,92,.45)}
-.stat{border-top:2px solid var(--navy);padding-top:16px}
-:root[data-theme=dark] .stat{border-color:#7FA8FF}
-.stat b{display:block;font-family:Sora,sans-serif;font-size:clamp(30px,4vw,44px);font-weight:600;letter-spacing:-.02em;color:var(--blue);line-height:1.1}
-.stat span{color:var(--muted);font-size:15px}
-@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}}
-</style>
-<section class="band stats" aria-label="Resultados">
-  <div class="wrap">
-    <div class="stat"><b data-count="100" data-pre="+">+100</b><span>contenedores enviados en 2025</span></div>
-    <div class="stat"><b data-count="100" data-pre="+">+100</b><span>fábricas verificadas</span></div>
-    <div class="stat"><b data-count="6">6</b><span>países con clientes en Latinoamérica, Europa y EE. UU.</span></div>
-    <div class="stat"><b data-count="8" data-pre="+US$" data-suf="M">+US$8M</b><span>al año vende hoy Tauros, cliente en Ecuador</span></div>
-  </div>
-</section>
-
-<style>
-.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:0;position:relative}
-.steps::before{content:"";position:absolute;left:19px;top:40px;bottom:40px;border-left:2px dashed var(--line)}
-.dot{position:relative;background:var(--bg)}
-.step{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:18px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line)}
-.dot{width:40px;height:40px;border-radius:50%;border:2px dashed var(--blue);display:grid;place-items:center;font:600 15px Sora,sans-serif;color:var(--blue)}
-.dot{transition:background .5s ease .25s,color .5s ease .25s,border-style 0s .25s}
-.step.in .dot,.step:last-child .dot,html:not(.js) .dot{background:var(--blue);color:#fff;border-style:solid}
-:root[data-theme=dark] .step.in .dot{color:#0B1324}
-.step p{color:var(--muted);margin-top:4px}
-.time{font-size:14px;color:var(--muted);white-space:nowrap;padding-top:4px}
-@media(max-width:600px){.step{grid-template-columns:44px minmax(0,1fr)}.time{grid-column:2;padding-top:0}}
-</style>
-<section class="band" id="proceso">
-  <div class="wrap">
-    <h2>Así llevamos tu producto de la fábrica a tu negocio</h2>
-    <p class="lead" style="margin-top:14px">Somos tu exportador en China: trabajamos con nuestra propia red de fabricantes y manejamos toda la cadena por ti. Un proyecto completo toma entre 3 y 6 meses en promedio, según el producto, y antes de comprar todo queda por escrito.</p>
-    <ol class="steps">
-      <li class="step reveal"><span class="dot">1</span><div><h3>Diagnóstico y llamada</h3><p>Revisamos tu negocio y tu proyecto. En la llamada decidimos juntos si trabajamos.</p></div><span class="time">~1 semana</span></li>
-      <li class="step reveal"><span class="dot">2</span><div><h3>Producto y proveedores</h3><p>Definimos especificaciones, enviamos RFQs, comparamos fábricas y conseguimos cotizaciones.</p></div><span class="time">2–3 semanas</span></li>
-      <li class="step reveal"><span class="dot">3</span><div><h3>Muestras y diseño</h3><p>Las muestras llegan a nuestra oficina en China y te las enviamos solo si hace falta. Nuestro equipo diseña tu marca, producto o empaque.</p></div><span class="time">1–6 meses</span></li>
-      <li class="step reveal"><span class="dot">4</span><div><h3>Propuesta y aprobación</h3><p>Recibes la cotización final con especificaciones, cantidad, precio y plazo. Si la fábrica quiere cambiar algo, te consultamos antes.</p></div><span class="time">—</span></li>
-      <li class="step reveal"><span class="dot">5</span><div><h3>Producción y control de calidad</h3><p>Damos seguimiento a la fábrica e inspeccionamos la producción con fotos y reporte. Si encontramos un problema, no despachamos hasta resolverlo.</p></div><span class="time">15–60 días</span></li>
-      <li class="step reveal"><span class="dot">6</span><div><h3>Envío y aduana</h3><p>Marítimo (30–60 días) o aéreo (10–30 días). Si lo necesitas, también te apoyamos con la aduana.</p></div><span class="time">10–60 días</span></li>
-    </ol>
-    <p style="margin-top:32px"><a class="cta" href="https://wearejds.com/es/f/laitan">Empezar con el diagnóstico →</a></p>
-  </div>
-</section>
-
-<style>
-.soft{background:var(--navy);color:#fff}
-.soft .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.soft .lead{color:#C9D6F2}.soft .kicker{color:#7FA8FF}
-.soft ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
-.soft li{padding-left:28px;position:relative}.soft li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:10px;border-radius:50%;background:#7FA8FF}
-.panel{background:#fff;color:#0B1530;border-radius:22px;padding:22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
-.panel .row{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:10px 0;border-bottom:1px solid #E3E7EF}
-.panel .row:last-child{border:0}
-.bar{height:8px;border-radius:99px;background:#E3E7EF;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:72%;background:#1E4FD8;border-radius:inherit}
-.ok{color:#14794a;font-weight:600}.now{color:#1E4FD8;font-weight:600}
-@media(max-width:760px){.soft .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band soft" id="software">
+<main>
+<!-- PORTADA -->
+<section class="band hero" id="inicio">
   <div class="wrap">
     <div>
-      <p class="kicker">Software propio con IA</p>
-      <h2 style="margin:12px 0 16px">Sigue tu pedido sin tener que preguntar</h2>
-      <p class="lead">Cuando empiezas a trabajar con nosotros, te damos acceso a nuestro software propio, con IA integrada y exclusivo para clientes. Así trabajamos más rápido y con más orden, y tú ves cada etapa de tu proyecto.</p>
-      <ul><li>Estado de tu pedido en tiempo real</li><li>Cotizaciones, fotos y reportes en un solo lugar</li><li>Solo nuestros clientes tienen acceso</li></ul>
+      <span class="pill reveal"><i></i>Equipo en China, atención en español</span>
+      <h1 class="reveal" style="--i:1">Fabricamos tu producto <em>directo en China<svg viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 8 Q80 1 150 6 T297 5"/></svg></em>, a precio de fábrica.</h1>
+      <p class="lead reveal" style="--i:2">Tu marca, producida en nuestra red de fábricas aliadas, con años de relación y prioridad de producción. LAITAN exporta directo a tu país: un solo responsable de principio a fin.</p>
+      <div class="acts reveal" style="--i:3">
+        <a class="cta" href="https://wearejds.com/es/diagnostico/formulario-laitan">Aplica para trabajar con Laitan <span class="arr">→</span></a>
+        <a class="cta ghost" href="#proceso">Ver cómo funciona</a>
+      </div>
     </div>
-    <div class="panel" role="img" aria-label="Ilustración del panel de seguimiento de un pedido">
-      <p style="font:600 13px Inter;color:#4A5468">Ilustración · Tu proyecto</p>
-      <p style="font:600 20px Sora,sans-serif;margin-top:4px">Pedido de muestra</p>
-      <div class="bar"><i></i></div><p style="font-size:13px;color:#4A5468">Etapa 5 de 6</p>
-      <div style="margin-top:14px">
-        <div class="row"><span>Proveedor verificado</span><span class="ok">Listo</span></div>
-        <div class="row"><span>Muestra aprobada</span><span class="ok">Listo</span></div>
-        <div class="row"><span>Producción en masa</span><span class="ok">Listo</span></div>
-        <div class="row"><span>Control de calidad</span><span class="now">En curso</span></div>
-        <div class="row"><span>Envío</span><span style="color:#4A5468">Pendiente</span></div>
+    <div class="collage reveal zoom" style="--i:2">
+      <figure class="c1"><img src="img/contenedor-10.jpg" alt="Contenedor lleno de producto con la marca de un cliente, listo para salir de China" width="1200" height="900"></figure>
+      <figure class="c2"><img src="img/prod-fumigadora-motor.jpg" alt="Bomba de fumigar fabricada con la marca de un cliente" width="1200" height="1200"></figure>
+      <div class="tagc t1"><b>Exportador</b>Suzhou Laitan International Trade Co., Ltd.</div>
+      <div class="tagc t2"><i></i>Control de calidad aprobado</div>
+    </div>
+  </div>
+  <div class="wrap route reveal" aria-hidden="true">
+    <svg viewBox="0 0 1180 150">
+      <path id="rt" class="dash" d="M70 104 Q590 -60 1110 104"/>
+      <circle cx="70" cy="104" r="9" fill="#0E2A5C"/><circle cx="1110" cy="104" r="9" fill="#1E4FD8"/>
+      <g><rect x="-17" y="-13" width="34" height="26" rx="5" fill="#1E4FD8"/><path d="M-17 -4 H17 M0 -13 V-4" stroke="#fff" stroke-width="2"/>
+        <animateMotion dur="7s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .55 1"><mpath href="#rt"/></animateMotion></g>
+      <text x="70" y="138" text-anchor="start">Fábrica en China</text>
+      <text x="590" y="62" text-anchor="middle" class="s">LAITAN exporta directo a tu país</text>
+      <text x="1110" y="138" text-anchor="end">Tu negocio</text>
+    </svg>
+  </div>
+</section>
+
+<!-- CIFRAS -->
+<section class="band stats" aria-label="Resultados">
+  <div class="wrap" data-stagger>
+    <div class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="11" rx="1.5"/><path d="M7 7v11M11 7v11M15 7v11M19 7v11"/></svg><b data-count="100" data-pre="+">+100</b><span>contenedores enviados en 2025</span><i style="--w:100%"></i></div>
+    <div class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6 4V10l6 4V4h6v17z"/></svg><b data-count="100" data-pre="+">+100</b><span>fábricas verificadas</span><i style="--w:100%"></i></div>
+    <div class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.500 0 18M12 3c-3 3.5-3 14.500 0 18"/></svg><b data-count="6">6</b><span>países a los que hemos exportado</span><i style="--w:60%"></i></div>
+    <div class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-9M15 6h6v6"/></svg><b data-count="8" data-pre="+US$" data-suf="M">+US$8M</b><span>al año vende hoy Tauros, cliente en Ecuador</span><i style="--w:80%"></i></div>
+  </div>
+</section>
+
+<!-- MARCAS -->
+<section class="brands" aria-label="Marcas para las que han producido nuestras fábricas">
+  <p class="kicker">Nuestras fábricas han producido para</p>
+  <div class="marquee"><div>
+    <span class="bm b1">TRUPER</span><span class="bm b2">Novafashion</span><span class="bm b3">ALTERMAN</span><span class="bm b4">TOYAMA</span><span class="bm b5">COOFIX</span><span class="bm b6">ABRO</span>
+    <span class="bm b1">TRUPER</span><span class="bm b2">Novafashion</span><span class="bm b3">ALTERMAN</span><span class="bm b4">TOYAMA</span><span class="bm b5">COOFIX</span><span class="bm b6">ABRO</span>
+    <span class="bm b1">TRUPER</span><span class="bm b2">Novafashion</span><span class="bm b3">ALTERMAN</span><span class="bm b4">TOYAMA</span><span class="bm b5">COOFIX</span><span class="bm b6">ABRO</span>
+    <span class="bm b1">TRUPER</span><span class="bm b2">Novafashion</span><span class="bm b3">ALTERMAN</span><span class="bm b4">TOYAMA</span><span class="bm b5">COOFIX</span><span class="bm b6">ABRO</span>
+  </div></div>
+  <p class="note">Las marcas pertenecen a sus dueños. Se mencionan porque fábricas de nuestra red han producido para ellas.</p>
+</section>
+
+<!-- TODO EN UNO -->
+<section class="band lively" id="todo-en-uno">
+  <div class="wrap">
+    <div class="head reveal" style="text-align:center;margin-inline:auto;justify-items:center">
+      <p class="kicker">Solución todo en uno</p>
+      <h2>De la idea al contenedor, con un solo equipo</h2>
+      <p class="lead">No tienes que coordinar a un diseñador, una fábrica, un inspector y un agente de carga. Lo hacemos nosotros.</p>
+    </div>
+    <div class="trio" data-stagger>
+      <article>
+        <div class="badge3 k1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></div>
+        <h3>Diseño y desarrollo de producto</h3>
+        <p>Nuestros diseñadores definen contigo especificaciones, marca y empaque. Tu producto sale con tu logo, tu color y tu caja.</p>
+      </article>
+      <article>
+        <div class="badge3 k2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6 4V10l6 4V4h6v17z"/><path d="m9 18 2 2 4-4"/></svg></div>
+        <h3>Producción y control de calidad</h3>
+        <p>Producimos en fábricas que nos dan prioridad e inspeccionamos antes de despachar, con fotos y reporte.</p>
+      </article>
+      <article>
+        <div class="badge3 k3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l2 3h14l2-3zM5 17V9h14v8M9 9V5h6v4M12 5V3"/></svg></div>
+        <h3>Logística hasta tu país</h3>
+        <p>LAITAN figura como exportador y coordina el envío marítimo o aéreo. Si lo necesitas, te apoyamos con la aduana.</p>
+      </article>
+    </div>
+    <div class="design reveal zoom">
+      <div><p class="kicker">¿Solo tienes una idea?</p><h3>No necesitas llegar con el diseño listo</h3><p>Nuestro equipo de diseño lo prepara para que la fábrica pueda producirlo.</p></div>
+      <ul>
+        <li><b>Mockups</b><span>Ves cómo quedará tu producto y tu empaque antes de fabricar.</span></li>
+        <li><b>Tech packs</b><span>Las fichas técnicas que la fábrica necesita para producir sin errores.</span></li>
+        <li><b>De IA a diseño real</b><span>Convertimos tus diseños hechos con inteligencia artificial en diseños profesionales.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARATIVA -->
+<section class="band cmp" id="por-que">
+  <div class="wrap">
+    <div class="head reveal" style="text-align:center;margin-inline:auto;justify-items:center">
+      <p class="kicker" style="color:var(--sky)">¿Por qué Laitan?</p>
+      <h2>Una fábrica produce. Nosotros nos hacemos cargo.</h2>
+      <p class="lead" style="color:#C9D6F2">Una fábrica o un trader común solo fabrica lo que le dices. No entiende tu marca ni te ayuda a llevar el producto hasta tu país.</p>
+    </div>
+    <div class="vs">
+      <div class="col us reveal left">
+        <div class="ttl"><svg viewBox="0 0 300 120" role="img" aria-label="laitan"><path d="M44 44 Q150 2 256 44" fill="none" stroke="#7FA8FF" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/><circle cx="44" cy="44" r="8" fill="#fff"/><circle cx="256" cy="44" r="8" fill="#7FA8FF"/><text x="150" y="112" text-anchor="middle" font-family="Sora,sans-serif" font-weight="600" font-size="80" letter-spacing="-3" fill="#fff">laitan</text></svg></div>
+        <ul data-stagger>
+          <li>Precio directo de fábrica</li>
+          <li>Entendemos tu marca y la desarrollamos contigo</li>
+          <li>Un solo responsable: LAITAN es tu exportador</li>
+          <li>Prioridad de producción en nuestras fábricas</li>
+          <li>Control de calidad antes de despachar</li>
+          <li>Logística hasta tu país</li>
+          <li>Portal privado para seguir tu pedido</li>
+        </ul>
+      </div>
+      <div class="col them reveal right">
+        <div class="ttl"><h3>Fábrica o trader común</h3></div>
+        <ul data-stagger>
+          <li>Precio según quién revenda</li>
+          <li>Solo producen lo que les pides</li>
+          <li>Varios proveedores y nadie responde por todo</li>
+          <li>Tu pedido espera su turno</li>
+          <li>La calidad cambia de un pedido a otro</li>
+          <li>La logística corre por tu cuenta</li>
+          <li>Te enteras del avance preguntando</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="chain reveal">
+      <div class="row old">
+        <span class="lab">Compra tradicional</span>
+        <div class="nodes"><b>Fábrica</b><i>+$</i><b>Trader</b><i>+$</i><b>Importador</b><i>+$</i><b>Mayorista</b><i>+$</i><b class="end">Tu negocio</b></div>
+      </div>
+      <div class="row new">
+        <span class="lab">Con Laitan</span>
+        <div class="nodes"><b>Fábrica aliada</b><i></i><b class="lt">LAITAN exporta</b><i></i><b class="end">Tu negocio</b></div>
+      </div>
+      <p class="note">Menos manos entre la fábrica y tu negocio: un precio más justo y más control sobre tu producto.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section class="band mist dotbg" id="proceso">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">El paso a paso</p>
+      <h2>Así llevamos tu producto de la fábrica a tu negocio</h2>
+      <p class="lead">Fabricamos en nuestra red de fábricas aliadas y LAITAN exporta directo a tu país. Un proyecto completo toma entre 3 y 6 meses en promedio, y antes de comprar todo queda por escrito.</p>
+    </div>
+    <div class="proc">
+      <ol class="steps" id="steps">
+        <li class="step reveal"><span class="dot">1</span><div><h3>Diagnóstico y llamada <span class="time">~1 semana</span></h3><p>Revisamos tu negocio y tu proyecto. En la llamada decidimos juntos si trabajamos.</p></div></li>
+        <li class="step reveal"><span class="dot">2</span><div><h3>Producto y fábrica <span class="time">2 a 3 semanas</span></h3><p>Definimos especificaciones y elegimos, dentro de nuestra red, la fábrica indicada para tu producto.</p></div></li>
+        <li class="step reveal"><span class="dot">3</span><div><h3>Muestras y diseño <span class="time">Según tu proyecto</span></h3><p>Recibimos las muestras en nuestra oficina en China y te damos nuestro feedback, o te las enviamos si prefieres tenerlas en la mano. Nuestro equipo diseña tu marca, producto o empaque.</p></div></li>
+        <li class="step reveal"><span class="dot">4</span><div><h3>Propuesta y aprobación</h3><p>Recibes la cotización final con especificaciones, cantidad, precio y plazo. Si la fábrica quiere cambiar algo, te consultamos antes.</p></div></li>
+        <li class="step reveal"><span class="dot">5</span><div><h3>Producción y control de calidad <span class="time">15 a 60 días</span></h3><p>Damos seguimiento a la fábrica e inspeccionamos la producción con fotos y reporte. Si encontramos un problema, no despachamos hasta resolverlo.</p></div></li>
+        <li class="step reveal"><span class="dot">6</span><div><h3>Envío y aduana <span class="time">10 a 60 días</span></h3><p>Marítimo o aéreo, según tu urgencia. Si lo necesitas, también te apoyamos con la aduana.</p></div></li>
+      </ol>
+      <aside class="card chart reveal right">
+        <h3>Cuánto toma cada etapa</h3>
+        <p class="note">En días. Depende del producto y del tipo de envío.</p>
+        <div class="bars">
+          <div class="bar"><div class="lab"><b>Diagnóstico</b><span>7 días</span></div><div class="track" style="--min:11.7%;--max:11.7%"><u></u><i></i></div></div>
+          <div class="bar"><div class="lab"><b>Producto y fábrica</b><span>14 a 21 días</span></div><div class="track" style="--min:23.3%;--max:35%"><u></u><i></i></div></div>
+          <div class="bar"><div class="lab"><b>Producción</b><span>15 a 60 días</span></div><div class="track" style="--min:25%;--max:100%"><u></u><i></i></div></div>
+          <div class="bar"><div class="lab"><b>Envío aéreo</b><span>10 a 30 días</span></div><div class="track" style="--min:16.7%;--max:50%"><u></u><i></i></div></div>
+          <div class="bar"><div class="lab"><b>Envío marítimo</b><span>30 a 60 días</span></div><div class="track" style="--min:50%;--max:100%"><u></u><i></i></div></div>
+        </div>
+        <div class="axis"><span>0</span><span>20</span><span>40</span><span>60 días</span></div>
+        <div class="legend"><span>Tiempo mínimo</span><span>Tiempo máximo</span></div>
+        <p class="chartx" style="margin-top:14px"><strong>Muestras y diseño:</strong> el tiempo depende de cada proyecto.</p>
+      </aside>
+    </div>
+    <p class="reveal" style="margin-top:36px"><a class="cta" href="https://wearejds.com/es/diagnostico/formulario-laitan">Aplica para trabajar con Laitan <span class="arr">→</span></a></p>
+  </div>
+</section>
+
+<!-- GARANTÍA -->
+<section class="band lively" id="garantia">
+  <div class="wrap">
+    <div class="guar reveal zoom">
+      <div class="tx">
+        <p class="kicker">Garantía Cero Lotes Malos</p>
+        <h2>Si la producción no está bien, no sale de China</h2>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#7FA8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span><strong>Contrato firmado.</strong> Antes de comprar dejamos por escrito las características y condiciones acordadas.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#7FA8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span><strong>Inspección con fotos y reporte</strong> cuando la producción está lista.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#7FA8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span><strong>Si encontramos un problema, no despachamos</strong> hasta resolverlo con la fábrica.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#7FA8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span><strong>Sin cambios a tus espaldas.</strong> Si la fábrica propone cambiar algo, te consultamos primero.</span></li>
+        </ul>
+      </div>
+      <div class="ph"><img src="img/reunion-muestras.jpg" alt="José revisa muestras de producto en una reunión con un proveedor" loading="lazy">
+        <svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#1E4FD8"/><path id="sc" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0" fill="none"/><text font-family="Inter,sans-serif" font-weight="600" font-size="11.5" letter-spacing="2.6" fill="#fff"><textPath href="#sc">CERO LOTES MALOS · CONTROL DE CALIDAD · </textPath></text><path d="m47 61 9 9 18-20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
     </div>
   </div>
 </section>
 
-<style>
-.case .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.case figure{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/3}.case figure img{width:100%;height:100%;object-fit:cover;display:block}
-.big{font:600 clamp(44px,6vw,72px)/1 Sora,sans-serif;color:var(--blue);letter-spacing:-.03em;margin:18px 0 6px}
-.clients{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.clients span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--muted)}
-@media(max-width:760px){.case .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band case mist" id="casos">
+<!-- CASOS -->
+<section class="band mist gridbg" id="casos">
   <div class="wrap">
-    <div>
-      <p class="kicker">Caso de éxito · Ecuador</p>
-      <h2 style="margin-top:12px">Tauros: una línea agrícola con calidad estable, contenedor tras contenedor</h2>
-      <p class="big">+US$8M</p>
-      <p class="note">en ventas al año hoy</p>
-      <p class="lead" style="margin-top:18px">Tauros es un distribuidor agrícola y ferretero de Ecuador que entró al mercado agrícola hace unos años, un mercado muy exigente en calidad y precio. Con ellos llevamos más de 50 contenedores, desde pulverizadoras y bombas a motor para fumigar hasta tijeras para cacao, siempre enfocados en una calidad estable y en el desarrollo de su marca.</p>
-      <p style="margin-top:26px"><a class="cta" href="casos.html">Ver todos los casos →</a></p>
+    <div class="tauros">
+      <div class="reveal left">
+        <p class="kicker">Caso de éxito · Ecuador</p>
+        <h2 style="margin-top:12px">Tauros: una línea agrícola con calidad estable, contenedor tras contenedor</h2>
+        <p class="big" data-count="8" data-pre="+US$" data-suf="M">+US$8M</p>
+        <p class="note">en ventas al año hoy</p>
+        <p class="lead" style="margin-top:18px">Tauros es un distribuidor agrícola y ferretero de Ecuador. Con ellos llevamos más de 50 contenedores, desde pulverizadoras y bombas a motor para fumigar hasta tijeras para cacao, siempre enfocados en una calidad estable y en el desarrollo de su marca.</p>
+        <p style="margin-top:26px"><a class="cta" href="casos.html">Ver todos los casos <span class="arr">→</span></a></p>
+      </div>
+      <figure class="reveal right zoomable"><img src="img/prod-fumigadora-motor.jpg" alt="Bomba de fumigar a motor Tauros TM-900 con su caja" loading="lazy"></figure>
     </div>
-    <figure><img src="foto-fabrica-audifonos.jpg" alt="José saluda al dueño de una fábrica de audífonos en China" loading="lazy" width="1400" height="779"></figure>
+    <div class="mini" data-stagger>
+      <a class="card" href="casos.html#stylish-pants"><span class="w">Chile · Moda</span><h3>Stylish Pants</h3><p>De revender otra marca a tener sus propios jeans.</p><span class="more">Leer el caso <span class="arr">→</span></span></a>
+      <a class="card" href="casos.html#prietos"><span class="w">Suecia · Marca propia</span><h3>Prietos Company</h3><p>De diseños hechos con IA a un producto real.</p><span class="more">Leer el caso <span class="arr">→</span></span></a>
+      <a class="card" href="casos.html#alpha"><span class="w">Ecuador · Bienestar</span><h3>Alpha Ecuador</h3><p>La marca de nuestro fundador, con +20M de visitas en redes.</p><span class="more">Leer el caso <span class="arr">→</span></span></a>
+    </div>
   </div>
 </section>
 
-<style>
-.faq{margin-top:32px;border-top:1px solid var(--line)}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font:600 17px Sora,sans-serif;position:relative;min-height:44px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:6px;top:16px;font-size:24px;color:var(--blue);transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{color:var(--muted);padding:0 0 20px;max-width:70ch}
-</style>
+<!-- PORTAL DE CLIENTES -->
+<section class="band portal" id="portal">
+  <div class="wrap">
+    <div class="top">
+      <span class="vip reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Acceso exclusivo para clientes</span>
+      <h2 class="reveal" style="--i:1">Tu propio portal privado. <span>Tu pedido a la vista, las 24 horas.</span></h2>
+      <p class="lead reveal" style="--i:2">Cuando empiezas a trabajar con nosotros recibes acceso a nuestro software propio, con IA integrada. Ves el avance de tu pedido etapa por etapa, tus documentos y los mensajes con nuestro equipo, sin tener que preguntar.</p>
+    </div>
+    <div class="shot reveal">
+      <div class="frame">
+        <div class="barr"><i></i><i></i><i></i><span><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#7FA8FF" stroke-width="3"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>portal privado · solo clientes</span></div>
+        <img src="img/portal-etapas.jpg" alt="Pantalla real del portal de clientes: las etapas del pedido y su estado" width="1600" height="440">
+      </div>
+    </div>
+
+    <div class="live reveal" id="live">
+      <h3>Las 5 etapas de tu pedido, en vivo</h3>
+      <p>Toca una etapa para ver qué encuentras en el portal en ese momento.</p>
+      <div class="stages" id="stages">
+        <button class="stage" type="button"><b>1</b><span>Descubrimiento</span></button>
+        <button class="stage" type="button"><b>2</b><span>Búsqueda de fábricas</span></button>
+        <button class="stage" type="button"><b>3</b><span>Armar pedido</span></button>
+        <button class="stage" type="button"><b>4</b><span>Producción</span></button>
+        <button class="stage" type="button"><b>5</b><span>Envío</span></button>
+      </div>
+      <div class="stagebox" id="stagebox" aria-live="polite"></div>
+    </div>
+
+    <div class="pan2">
+      <div class="pan reveal left"><h4>Documentos <span>Ejemplo ilustrativo</span></h4>
+        <div class="doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Cotización final<em>PDF</em></div>
+        <div class="doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Contrato firmado<em>PDF</em></div>
+        <div class="doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 16-5-5-8 8"/></svg>Fotos de inspección<em>Galería</em></div>
+        <div class="doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Documentos de envío<em>PDF</em></div>
+      </div>
+      <div class="pan wa reveal right"><div class="wah"><span class="av">L</span><div><b>Equipo Laitan</b><small>en línea</small></div><em>Ejemplo ilustrativo</em></div>
+        <div class="wab">
+        <div class="msg">La producción va al 80%. Mañana subimos las fotos de la inspección.<time>10:24</time></div>
+        <div class="msg me">Perfecto. ¿Ya tienen fecha estimada de embarque?<time>10:26 <span>✓✓</span></time></div>
+        <div class="msg">Sí, ya está en tu portal, en la etapa de Envío.<time>10:27</time></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pend reveal">
+      <p>El acceso al portal no se vende por separado: se activa cuando empezamos a trabajar juntos.</p>
+      <a class="cta white" href="https://wearejds.com/es/diagnostico/formulario-laitan">Aplica para trabajar con Laitan <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORÍAS -->
+<section class="band gridbg" id="categorias">
+  <div class="wrap">
+    <div class="railhead reveal">
+      <div class="head" style="margin:0">
+        <p class="kicker">Categorías con las que ya hemos trabajado</p>
+        <h2>Categorías en las que somos expertos</h2>
+      </div>
+      <div class="railnav"><button type="button" aria-label="Anterior" data-prev>←</button><button type="button" aria-label="Siguiente" data-next>→</button><a class="cta ghost" href="categorias.html" style="background:#fff">Ver todas las categorías <span class="arr">→</span></a></div>
+    </div>
+  </div>
+  <div class="rail reveal" data-rail>
+      <a class="card rc" href="categorias.html#c-agricola"><div class="pic"><img src="img/contenedor-09.jpg" alt="Maquinaria agrícola" loading="lazy"></div><div class="tx"><span class="moqchip">MOQ desde 100 unidades</span><h3>Maquinaria agrícola</h3><p>Fumigadoras a motor y a batería, motoguadañas</p><span class="more">Ver productos <span class="arr">→</span></span></div></a>
+      <a class="card rc" href="categorias.html#c-ferreteria"><div class="pic"><img src="img/prod-taladro.jpg" alt="Ferretería y herramientas" loading="lazy"></div><div class="tx"><span class="moqchip">MOQ desde 100 unidades</span><h3>Ferretería y herramientas</h3><p>Taladros y herramientas a batería</p><span class="more">Ver productos <span class="arr">→</span></span></div></a>
+      <a class="card rc" href="categorias.html#c-denim"><div class="pic"><img src="img/prod-jeans.jpg" alt="Denim" loading="lazy"></div><div class="tx"><span class="moqchip">MOQ 300 unidades</span><h3>Denim</h3><p>Jeans con tu tela, corte y etiquetas</p><span class="more">Ver productos <span class="arr">→</span></span></div></a>
+      <a class="card rc" href="categorias.html#c-bienestar"><div class="pic"><img src="img/prod-dilatador.jpg" alt="Bienestar y cuidado personal" loading="lazy"></div><div class="tx"><span class="moqchip">MOQ desde 500 unidades</span><h3>Bienestar y cuidado personal</h3><p>Dilatadores nasales, antifaces, cinta bucal</p><span class="more">Ver productos <span class="arr">→</span></span></div></a>
+      <a class="card rc" href="categorias.html#c-electronica"><div class="pic"><img src="img/prod-audifonos-2.jpg" alt="Electrónica de consumo" loading="lazy"></div><div class="tx"><span class="moqchip">MOQ 1.000 unidades</span><h3>Electrónica de consumo</h3><p>Audífonos de conducción ósea a prueba de agua</p><span class="more">Ver productos <span class="arr">→</span></span></div></a>
+      <a class="card rc allc" href="categorias.html"><span>Ver todas las categorías y productos</span><b>→</b></a>
+  </div>
+</section>
+
+<!-- CONTENEDORES -->
+<section class="band" id="contenedores">
+  <div class="wrap">
+    <div class="railhead reveal">
+      <div class="head" style="margin:0">
+        <p class="kicker">La prueba está en los contenedores</p>
+        <h2>Contenedores que ya llenamos</h2>
+        <p class="lead">Fotos reales de cargas que salieron de China con la marca de cada cliente.</p>
+      </div>
+      <div class="railnav"><button type="button" aria-label="Anterior" data-prev>←</button><button type="button" aria-label="Siguiente" data-next>→</button></div>
+    </div>
+  </div>
+  <div class="rail conts reveal" data-rail>
+      <figure data-zoom><img src="img/contenedor-10.jpg" alt="Contenedor lleno de cajas listo para cerrar" loading="lazy"><figcaption>Contenedor completo, listo para cerrar</figcaption></figure>
+      <figure data-zoom><img src="img/contenedor-11.jpg" alt="Contenedor cargado con cajas Tauros" loading="lazy"><figcaption>Carga de línea agrícola Tauros</figcaption></figure>
+      <figure data-zoom><img src="img/contenedor-07.jpg" alt="Pallets de producto Tauros entrando al contenedor" loading="lazy"><figcaption>Pallets entrando al contenedor</figcaption></figure>
+      <figure data-zoom><img src="img/contenedor-08.jpg" alt="Contenedor lleno de producto Tauros" loading="lazy"><figcaption>Cada caja con la marca del cliente</figcaption></figure>
+      <figure data-zoom><img src="img/contenedor-12.jpg" alt="Contenedor con cajas apiladas hasta el techo" loading="lazy"></figure>
+      <figure data-zoom><img src="img/contenedor-04.jpg" alt="Pared de cajas Tauros en bodega antes del despacho" loading="lazy"><figcaption>Producción terminada en bodega</figcaption></figure>
+      <figure data-zoom><img src="img/contenedor-13.jpg" alt="Contenedor cargado visto desde la puerta" loading="lazy"></figure>
+      <figure data-zoom><img src="img/contenedor-09.jpg" alt="Pallet de bombas de fumigar a batería" loading="lazy"><figcaption>Bombas de fumigar a batería</figcaption></figure>
+      <figure data-zoom><img src="img/contenedor-17.jpg" alt="Contenedor cargado con cajas Tauros" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- PAÍSES -->
+<section class="band mist dotbg" style="padding-block:clamp(48px,6vw,80px)" aria-label="Países a los que hemos exportado">
+  <div class="wrap">
+    <div class="head reveal" style="text-align:center;margin-inline:auto;justify-items:center">
+      <p class="kicker">Exportamos directo a tu país</p>
+      <h2>Países a los que hemos exportado</h2>
+    </div>
+    <div data-flags></div>
+  </div>
+</section>
+
+<!-- PREGUNTAS -->
 <section class="band" id="preguntas">
   <div class="wrap" style="max-width:860px">
-    <h2>Preguntas frecuentes</h2>
-    <div class="faq">
+    <p class="kicker reveal">Antes de aplicar</p>
+    <h2 class="reveal" style="margin-top:12px">Preguntas frecuentes</h2>
+    <div class="faq reveal">
       <details><summary>¿Desde cuánto me recomiendan empezar a importar?</summary><p>Recomendamos empezar con US$10.000 en mercancía. Evaluamos cada caso, porque el mínimo depende del producto y de lo que permita fabricar el proveedor.</p></details>
       <details><summary>¿Cómo es trabajar con ustedes?</summary><p>Actuamos como <strong>tu exportador en China</strong>: manejamos la relación con nuestra propia red de fabricantes y gestionamos toda la cadena, desde el proveedor hasta el despacho. Para empezar hay un costo inicial único. En los pedidos siguientes, nuestro servicio ya está incluido en el precio del producto: tú recibes una sola cotización y no vuelves a pagar la asesoría.</p></details>
       <details><summary>¿Cuánto tiempo toma todo el proceso?</summary><p>Entre 3 y 6 meses en promedio, desde el diagnóstico hasta la llegada de la mercancía. Depende del producto, de si hacen falta muestras y del método de envío.</p></details>
       <details><summary>¿Qué seguridad me dan?</summary><p>Firmamos un contrato. Antes de comprar, dejamos por escrito las características y condiciones acordadas, y si la fábrica propone un cambio te lo consultamos primero.</p></details>
-      <details><summary>¿Cómo manejan las muestras?</summary><p>Las muestras llegan a nuestra oficina en China. Las revisamos ahí y solo te las enviamos cuando es necesario, para que ahorres en envíos.</p></details>
+      <details><summary>¿Cómo manejan las muestras?</summary><p>Recibimos las muestras en nuestra oficina en China y te damos nuestro feedback. Si prefieres verlas en persona, te las enviamos sin problema. El tiempo de esta etapa depende de cada proyecto.</p></details>
       <details><summary>¿Qué calidad manejan?</summary><p>Calidad media y alta; no trabajamos productos de baja calidad. No buscamos el precio más bajo del mercado, sino la mejor relación entre calidad y precio.</p></details>
       <details><summary>¿Qué pasa si el producto sale mal?</summary><p>Hacemos control de calidad cuando la producción está lista, con fotos y reporte. Si encontramos un problema, no despachamos hasta resolverlo.</p></details>
       <details><summary>¿Se encargan también de la logística y la aduana?</summary><p>Nuestra especialidad son las compras en China. Si necesitas ayuda con la logística o la aduana, también te apoyamos.</p></details>
@@ -219,58 +665,53 @@ p{margin:0}.wrap{max-width:1180px;margin:0 auto}.band{padding:clamp(48px,7vw,88p
   </div>
 </section>
 
-<style>
-.apply{background:var(--navy);color:#fff;text-align:center}
-.apply .wrap{max-width:760px}.apply .lead{color:#C9D6F2;margin:16px auto 0}
-.formbox{margin-top:32px;background:#fff;color:#0B1530;border-radius:24px;padding:clamp(22px,4vw,36px);text-align:left}
-.formbox ol{margin:14px 0 0;padding-left:20px;color:#4A5468}.formbox li{margin:6px 0}
-.formbox .cta{margin-top:22px;width:100%;justify-content:center}
-</style>
+<!-- APLICAR -->
 <section class="band apply" id="aplicar">
+  <svg class="arcs" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-40 620 Q420 120 980 420 T1500 260" fill="none" stroke="#7FA8FF" stroke-opacity=".3" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/><path d="M-60 300 Q500 -80 1500 560" fill="none" stroke="#7FA8FF" stroke-opacity=".18" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/></svg>
   <div class="wrap">
-    <h2>¿Qué producto te gustaría importar primero?</h2>
-    <p class="lead">Llena el formulario. Si vemos que estamos en la misma sintonía y podemos trabajar juntos, te escribimos por WhatsApp.</p>
+    <p class="kicker reveal" style="color:var(--sky)">Diagnóstico gratuito</p>
+    <h2 class="reveal" style="margin-top:12px">¿Quieres que diagnostiquemos tu caso?</h2>
+    <p class="lead reveal" style="--i:1">Para trabajar juntos, primero queremos entender tu negocio. Responde unas preguntas y te damos un diagnóstico completo de tu caso, en menos de 5 minutos.</p>
     <!-- Formulario: CRM de JDS -->
-    <div class="formbox">
-      <p style="font:600 18px Sora,sans-serif">Formulario de diagnóstico · de 2 a 5 minutos</p>
+    <div class="formbox reveal zoom" style="--i:2">
+      <p style="font:600 18px Sora,sans-serif">Tu diagnóstico · menos de 5 minutos</p>
       <ol><li>Tus datos y tu país</li><li>Tu negocio y el producto que quieres importar</li><li>Cuántas unidades vendes al mes</li><li>Tu presupuesto para mercancía</li><li>Cuándo necesitas recibirla</li></ol>
-      <a class="cta" href="https://wearejds.com/es/f/laitan" id="form-link">Llenar el formulario →</a>
-      <p class="note" style="margin-top:12px;text-align:center;color:#4A5468">Recomendado desde US$10.000 en mercancía</p>
+      <a class="cta" href="https://wearejds.com/es/diagnostico/formulario-laitan" id="form-link">Hacer mi diagnóstico <span class="arr">→</span></a>
+      <p class="note" style="margin-top:12px;text-align:center">Recomendado desde US$10.000 en mercancía</p>
     </div>
   </div>
 </section>
+</main>
 
-<style>
-footer{padding:36px max(5vw,18px);border-top:1px solid var(--line)}
-.fnav{display:flex;gap:18px}.fnav a{color:var(--muted)}.fnav a:hover{color:var(--blue)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:14px;color:var(--muted)}
-</style>
-<footer>
-  <div class="wrap">
-    <span>© 2026 Suzhou Laitan International Trade · Suzhou, China</span>
-    <nav class="fnav" aria-label="Páginas"><a href="index.html">Inicio</a><a href="casos.html">Casos</a><a href="nosotros.html">Sobre nosotros</a></nav>
-    <span>joselopez@joseduardols.com</span>
-  </div>
-</footer>
+<footer id="foot"></footer>
 
+<script src="app.js"></script>
 <script>
 {
-  const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const items=[...document.querySelectorAll(".reveal")];
-  const nums=[...document.querySelectorAll("[data-count]")];
-  const fmt=(el,v)=>{el.textContent=(el.dataset.pre||"")+v+(el.dataset.suf||"")};
-  const count=el=>{
-    const to=+el.dataset.count,t0=performance.now(),dur=1400;
-    const tick=now=>{const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);fmt(el,Math.round(to*e));if(p<1)requestAnimationFrame(tick)};
-    requestAnimationFrame(tick);
-  };
-  if(still||!("IntersectionObserver" in window)){items.forEach(i=>i.classList.add("in"))}
-  else{
-    const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}},{threshold:.35});
-    items.forEach(i=>io.observe(i));
-    const nio=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){count(e.target);nio.unobserve(e.target)}}},{threshold:.6});
-    nums.forEach(n=>{fmt(n,0);nio.observe(n)});
-  }
+// Línea del proceso que se llena al bajar
+const steps=document.getElementById('steps'),lis=[...steps.children];
+const fill=()=>{const r=steps.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.62-r.top)/r.height));steps.style.setProperty('--p',p);lis.forEach((li,i)=>li.classList.toggle('on',p>=i/(lis.length-1)-.02))};
+addEventListener('scroll',fill,{passive:true});addEventListener('resize',fill);fill();
+
+// Líneas deslizables (categorías y contenedores)
+document.querySelectorAll('[data-rail]').forEach(r=>{const sec=r.closest('section'),go=d=>r.scrollBy({left:d*Math.max(320,r.clientWidth*.7),behavior:'smooth'});
+  sec.querySelector('[data-prev]')?.addEventListener('click',()=>go(-1));sec.querySelector('[data-next]')?.addEventListener('click',()=>go(1))});
+
+// Etapas del portal
+const S=[
+ ['Descubrimiento','Entendemos tu negocio y definimos contigo qué producto vas a fabricar y con qué especificaciones.',['Ficha de tu proyecto','Especificaciones']],
+ ['Búsqueda de fábricas','Nuestro equipo asigna tu producto a la fábrica indicada de nuestra red. Tú ves cómo avanza esta etapa.',['Avance de la etapa','Mensajes']],
+ ['Armar pedido','Tu pedido toma forma: productos, cantidades y cotización, todo por escrito antes de comprar.',['Resumen del pedido','Cotización']],
+ ['Producción','Seguimos la producción por ti. Subimos el avance, las fotos y el reporte de control de calidad.',['Avance','Fotos de inspección','Reporte de calidad']],
+ ['Envío','LAITAN exporta tu mercancía. Ves los documentos y el estado del envío hasta que llega a tu negocio.',['Documentos de envío','Estado del despacho']]];
+const st=document.getElementById('stages'),bt=[...st.children],box=document.getElementById('stagebox');
+let cur=-1,timer;
+const show=i=>{cur=i;st.style.setProperty('--s',i/(bt.length-1));bt.forEach((b,k)=>{b.classList.toggle('done',k<i);b.classList.toggle('now',k===i)});
+  box.innerHTML=`<div class="fade"><h4>Etapa ${i+1} de 5 · ${S[i][0]}</h4><p>${S[i][1]}</p></div><div class="see fade">${S[i][2].map(x=>`<span>${x}</span>`).join('')}</div>`};
+const auto=()=>{clearInterval(timer);timer=setInterval(()=>show((cur+1)%S.length),3200)};
+bt.forEach((b,i)=>b.addEventListener('click',()=>{show(i);auto()}));
+show(0);
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)new IntersectionObserver(es=>{es[0].isIntersecting?auto():clearInterval(timer)},{threshold:.3}).observe(document.getElementById('live'));
 }
 </script>
 </body>
