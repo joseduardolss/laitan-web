@@ -10,6 +10,8 @@ document.documentElement.classList.add('js');
 {
 const LOGO = '<svg class="logo" viewBox="0 0 300 120" role="img" aria-label="laitan"><path d="M44 44 Q150 2 256 44" fill="none" stroke="#1E4FD8" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/><circle cx="44" cy="44" r="8" fill="currentColor"/><circle cx="256" cy="44" r="8" fill="#1E4FD8"/><text x="150" y="112" text-anchor="middle" font-family="Sora,sans-serif" font-weight="600" font-size="80" letter-spacing="-3" fill="currentColor">laitan</text></svg>';
 const ARROW = '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6"/></svg>';
+const here = location.pathname.replace(/index\.html$/, '');
+document.querySelectorAll('[data-menu]').forEach(n => n.innerHTML = [['/', 'Lo que hacemos'], ['/categorias.html', 'Categorías'], ['/nosotros.html', 'Sobre nosotros']].map(([h, t]) => `<a href="${h}"${here === h || here === h.replace('.html', '') ? ' aria-current="page"' : ''}>${t}</a>`).join(''));
 document.querySelectorAll('[data-logo]').forEach(e => e.innerHTML = LOGO);
 document.querySelectorAll('[data-arrow]').forEach(e => e.insertAdjacentHTML('beforeend', ' ' + ARROW));
 document.querySelectorAll('[data-wa]').forEach(a => a.href = 'https://wa.me/' + LAITAN.WHATSAPP + '?text=' + encodeURIComponent('Hola, tengo un negocio y quiero desarrollar mi propia línea de herramientas y maquinaria con Laitan'));
@@ -17,7 +19,7 @@ const foot = document.querySelector('#pie');
 if (foot) foot.innerHTML = `<div class="in">
   <div><a href="/" aria-label="Laitan, inicio">${LOGO}</a>Desarrollo de producto y abastecimiento<br>de herramientas y maquinaria desde China.</div>
   <div class="cols">
-    <div><h3>Laitan</h3><a href="/#hacemos">Qué hacemos</a><a href="/#productos">Productos</a><a href="/#caso">Caso Tauros</a><a href="/#empresa">La empresa</a></div>
+    <div><h3>Laitan</h3><a href="/">Lo que hacemos</a><a href="/categorias.html">Categorías y productos</a><a href="/#caso">Caso Tauros</a><a href="/nosotros.html">Sobre nosotros</a></div>
     <div><h3>Contacto</h3><a href="/diagnostico">Agendar una reunión</a><a href="https://wa.me/${LAITAN.WHATSAPP}" target="_blank" rel="noopener">WhatsApp +86 134 5161 6541</a><a href="mailto:${LAITAN.CORREO}">${LAITAN.CORREO}</a></div>
   </div>
   <p class="legal">© 2026 Suzhou Laitan International Trade Co., Ltd. · 苏州莱坦国际贸易有限公司 · Suzhou Industrial Park, Jiangsu, China.<br>Importar y lanzar una marca tiene riesgo. Los resultados dependen de cada negocio.</p></div>`;
