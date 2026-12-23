@@ -3,142 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agenda tu reunión | Laitan</title>
-<meta name="description" content="Cuéntanos de tu ferretería, almacén agrícola o distribuidora en ocho preguntas. Armamos tu punto de partida y agendas una reunión con Laitan.">
-<link rel="canonical" href="https://www.laitaninternational.com/diagnostico">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Cuéntanos de tu negocio. Armamos tu punto de partida.">
-<meta property="og:description" content="Ocho preguntas, dos minutos, y agendas tu reunión con Laitan.">
-<meta property="og:image" content="https://www.laitaninternational.com/img/contenedor-10.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F6F8FC">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Formulario de diagnóstico | Laitan</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://wearejds.com/es/f/laitanformulario">
+<link rel="canonical" href="https://wearejds.com/es/f/laitanformulario">
 <link rel="stylesheet" href="/sitio.css">
 </head>
 <body>
-
-<div class="nav"><div class="in">
-  <a href="/" aria-label="Laitan, inicio" data-logo></a>
-  <a class="btn line" data-wa target="_blank" rel="noopener">Escribir por WhatsApp</a>
-</div></div>
-
 <main class="flow"><div class="in">
-  <a class="back" href="/">← Volver al sitio</a>
-  <p class="eye">Agenda tu reunión</p>
-  <h1>Cuéntanos de tu negocio. <em>Armamos tu punto de partida.</em></h1>
-  <ol class="trail" id="trail">
-    <li><i>01</i>Nos cuentas<small>Ocho preguntas sobre tu negocio.</small></li>
-    <li><i>02</i>Tu punto de partida<small>Con qué tipo de pedido conviene empezar.</small></li>
-    <li><i>03</i>Agendas la reunión<small>Treinta minutos, sin costo.</small></li>
-  </ol>
-  <div class="card panel" id="panel" aria-live="polite">
-    <noscript>Para responder las preguntas necesitas activar JavaScript. También puedes escribirnos por WhatsApp al +86 134 5161 6541.</noscript>
-  </div>
-  <p class="safe">Tus respuestas se quedan en tu navegador hasta que tú las envías al agendar.</p>
+  <p class="eye">Formulario de diagnóstico</p>
+  <h1>Te llevamos <em>al formulario.</em></h1>
+  <p class="lead">Si no se abre solo, <a href="https://wearejds.com/es/f/laitanformulario" style="color:var(--blue);text-decoration:underline">entra aquí</a>.</p>
 </div></main>
-
-<script src="/sitio.js"></script>
-<script>
-{
-const PAISES = ['Ecuador', 'Colombia', 'Perú', 'Bolivia', 'Chile', 'Argentina', 'Paraguay', 'Uruguay', 'Venezuela', 'Panamá', 'Costa Rica', 'Nicaragua', 'Honduras', 'El Salvador', 'Guatemala', 'México', 'República Dominicana', 'Otro país'];
-const Q = [
-  { k: 'tipo', t: '¿Qué tipo de negocio tienes?', o: ['Ferretería', 'Almacén agrícola', 'Distribuidor o mayorista', 'Otro tipo de negocio'] },
-  { k: 'lugar', t: '¿Dónde está tu negocio?', f: 'lugar' },
-  { k: 'lineas', t: '¿Qué líneas te interesa desarrollar?', h: 'Puedes marcar varias.', multi: 1, o: ['Maquinaria agrícola', 'Fumigación', 'Herramienta eléctrica y de batería', 'Bombas de agua', 'Herramienta manual', 'Material eléctrico', 'Otra línea'] },
-  { k: 'compras', t: '¿Cuánto compras de inventario al año?', h: 'Un aproximado en dólares está bien.', o: ['Menos de 50.000', 'Entre 50.000 y 100.000', 'Entre 100.000 y 300.000', 'Más de 300.000'] },
-  { k: 'china', t: '¿Ya has traído producto de China?', o: ['No, compro todo en mi país', 'Sí, a través de un importador o agente', 'Sí, he importado directo'] },
-  { k: 'capital', t: '¿Con cuánto capital contarías para un primer pedido?', h: 'Solo la mercancía, en dólares. El flete y los impuestos van aparte.', o: ['Menos de 15.000', 'Entre 15.000 y 20.000', 'Entre 20.000 y 50.000', 'Más de 50.000'] },
-  { k: 'marca', t: '¿Tienes una marca propia?', o: ['Sí, ya vendo con mi marca', 'No, quiero crearla', 'Todavía no lo sé'] },
-  { k: 'quien', t: '¿Con quién vamos a hablar?', f: 'quien' }
-];
-const A = {}; let i = -1;
-const panel = document.querySelector('#panel'), trail = [...document.querySelectorAll('#trail li')];
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const arrow = '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 6h8M6.500 2.500 10 6l-3.500 3.500"/></svg>';
-const setTrail = n => trail.forEach((li, j) => { li.className = j < n ? 'ok' : j === n ? 'at' : ''; });
-
-function intro() {
-  i = -1; setTrail(0);
-  panel.innerHTML = `<div class="step"><h2>Listo cuando tú lo estés.</h2><p class="hint">Son ocho preguntas rápidas. Toman unos dos minutos.</p><div class="rowb" style="justify-content:flex-start"><button class="btn" id="go">Empezar ${arrow}</button></div></div>`;
-  panel.querySelector('#go').onclick = () => show(0);
-}
-
-function show(n) {
-  i = n; setTrail(0);
-  const q = Q[n], v = A[q.k];
-  let body = '';
-  if (q.o) body = `<div class="opts${q.multi ? ' multi' : ''}" role="group">${q.o.map(o => `<button type="button" aria-pressed="${q.multi ? !!(v && v.includes(o)) : v === o}">${o}</button>`).join('')}</div>`;
-  else if (q.f === 'lugar') body = `<div class="fields"><label>País<select id="pais" autocomplete="country-name"><option value="">Elige tu país</option>${PAISES.map(p => `<option${v && v.pais === p ? ' selected' : ''}>${p}</option>`).join('')}</select></label><label>Ciudad<input id="ciudad" autocomplete="address-level2" value="${esc(v ? v.ciudad : '')}"></label></div>`;
-  else body = `<div class="fields"><label>Tu nombre<input id="nombre" autocomplete="name" value="${esc(v ? v.nombre : '')}"></label><label>Nombre de tu negocio<input id="negocio" autocomplete="organization" value="${esc(v ? v.negocio : '')}"></label></div>`;
-  panel.innerHTML = `<div class="step"><p class="prog"><span>Pregunta ${n + 1} / ${Q.length}</span><i><b style="width:${n / Q.length * 100}%"></b></i></p>
-    <h2 tabindex="-1">${q.t}</h2>${q.h ? `<p class="hint">${q.h}</p>` : ''}${body}<p class="err" role="alert"></p>
-    <div class="rowb"><button type="button" class="prev">← Atrás</button><button type="button" class="btn" id="next">${n === Q.length - 1 ? 'Ver mi punto de partida' : 'Continuar'} ${arrow}</button></div></div>`;
-  requestAnimationFrame(() => panel.querySelector('.prog b').style.width = (n + 1) / Q.length * 100 + '%');
-  panel.querySelector('h2').focus({ preventScroll: true });
-  panel.querySelector('.prev').onclick = () => n ? show(n - 1) : intro();
-  panel.querySelector('#next').onclick = next;
-  panel.querySelectorAll('.opts button').forEach(b => b.onclick = () => {
-    if (q.multi) { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); A[q.k] = [...panel.querySelectorAll('.opts [aria-pressed=true]')].map(x => x.textContent); }
-    else { panel.querySelectorAll('.opts button').forEach(x => x.setAttribute('aria-pressed', x === b)); A[q.k] = b.textContent; setTimeout(next, 260); }
-  });
-  panel.querySelectorAll('input').forEach(e => e.onkeydown = ev => { if (ev.key === 'Enter') next(); });
-}
-
-function next() {
-  const q = Q[i], err = panel.querySelector('.err'), val = id => panel.querySelector(id).value.trim();
-  if (q.f === 'lugar') { A.lugar = { pais: val('#pais'), ciudad: val('#ciudad') }; if (!A.lugar.pais || !A.lugar.ciudad) return err.textContent = 'Elige tu país y escribe tu ciudad para continuar.'; }
-  else if (q.f === 'quien') { A.quien = { nombre: val('#nombre'), negocio: val('#negocio') }; if (!A.quien.nombre || !A.quien.negocio) return err.textContent = 'Escribe tu nombre y el de tu negocio para continuar.'; }
-  else if (!A[q.k] || !A[q.k].length) return err.textContent = 'Elige una opción para continuar.';
-  i < Q.length - 1 ? show(i + 1) : plan();
-}
-
-function plan() {
-  setTrail(1);
-  const c = Q[5].o.indexOf(A.capital), ch = Q[4].o.indexOf(A.china), m = Q[6].o.indexOf(A.marca), v = Q[3].o.indexOf(A.compras);
-  const P = [
-    c === 0 ? ['Empezar con pocas referencias y carga consolidada', 'Con menos de 15.000 dólares conviene probar pocos productos antes de pensar en un contenedor.']
-      : c === 3 ? ['Un contenedor completo con tu línea', 'Con ese capital se puede armar una línea propia desde el primer pedido.']
-      : ['Un primer pedido mixto', 'Productos de varias fábricas en un mismo contenedor, para no cargar todo el capital en una sola referencia.'],
-    ch === 0 ? ['Muestras antes de producir', 'Como sería tu primera compra en China, cada producto se aprueba con muestra antes de fabricar.']
-      : ch === 1 ? ['Comparar lo que pagas hoy', 'Revisamos tus precios actuales contra fabricar directo, producto por producto.']
-      : ['Revisar tus pedidos anteriores', 'Vemos qué se puede mejorar en calidad, especificaciones y empaque frente a lo que ya trajiste.'],
-    m === 0 ? ['Partir de tu marca', 'Adaptamos tus colores, tu logo y tu empaque a cada producto.']
-      : ['Definir marca y empaque', 'Nuestros diseñadores preparan colores, logo y cajas junto con el producto.']
-  ];
-  if (v === 0) P.push(['Traer solo lo que conviene', 'Con ese volumen de compras puede convenir traer algunos productos y seguir comprando el resto en tu país.']);
-  const lineas = A.lineas.join(', ');
-  panel.innerHTML = `<div class="step"><p class="prog"><span>Tu punto de partida</span><i><b style="width:100%"></b></i></p>
-    <h2 tabindex="-1">${esc(A.quien.nombre.split(' ')[0])}, por aquí empezaríamos.</h2>
-    <p class="hint">Es una primera lectura con lo que nos contaste. La afinamos contigo en la reunión, con tus productos y tus números.</p>
-    <div class="sum"><span>${esc(A.quien.negocio)}</span><span>${A.tipo}</span><span>${esc(A.lugar.ciudad)}, ${A.lugar.pais}</span><span>${lineas}</span></div>
-    <ol class="plan">${P.map((p, n) => `<li style="--n:${n}"><b>${p[0]}</b><span>${p[1]}</span></li>`).join('')}</ol>
-    <div class="rowb"><button type="button" class="prev">← Cambiar respuestas</button><button type="button" class="btn" id="next">Agendar mi reunión ${arrow}</button></div></div>`;
-  panel.querySelector('h2').focus({ preventScroll: true });
-  panel.querySelector('.prev').onclick = () => show(Q.length - 1);
-  panel.querySelector('#next').onclick = agenda;
-}
-
-function agenda() {
-  setTrail(2);
-  const msg = ['Hola, quiero agendar mi reunión con Laitan.', '', `Nombre: ${A.quien.nombre}`, `Negocio: ${A.quien.negocio} (${A.tipo})`, `Ubicación: ${A.lugar.ciudad}, ${A.lugar.pais}`, `Líneas: ${A.lineas.join(', ')}`, `Compras al año (USD): ${A.compras}`, `China: ${A.china}`, `Capital primer pedido (USD): ${A.capital}`, `Marca propia: ${A.marca}`].join('\n');
-  const wa = 'https://wa.me/' + LAITAN.WHATSAPP + '?text=' + encodeURIComponent(msg);
-  panel.innerHTML = LAITAN.AGENDA
-    ? `<div class="step"><h2 tabindex="-1">Elige el día y la hora.</h2><p class="hint">Se abre nuestro calendario. Después envíanos tus respuestas por WhatsApp para llegar preparados a la reunión.</p>
-       <div class="rowb" style="justify-content:flex-start;flex-wrap:wrap"><a class="btn" href="${esc(LAITAN.AGENDA)}" target="_blank" rel="noopener">Abrir el calendario ${arrow}</a><a class="btn line" href="${wa}" target="_blank" rel="noopener">Enviar mis respuestas por WhatsApp</a></div>
-       <div class="rowb"><button type="button" class="prev">← Volver</button></div></div>`
-    : `<div class="step"><h2 tabindex="-1">Último paso: envíanos tus respuestas.</h2><p class="hint">Se abre WhatsApp con tus respuestas ya escritas. Solo tienes que enviarlas, y por ahí mismo te confirmamos el día y la hora de la reunión.</p>
-       <div class="rowb" style="justify-content:flex-start"><a class="btn" href="${wa}" target="_blank" rel="noopener">Enviar y agendar por WhatsApp ${arrow}</a></div>
-       <div class="rowb"><button type="button" class="prev">← Volver</button></div></div>`;
-  panel.querySelector('h2').focus({ preventScroll: true });
-  panel.querySelector('.prev').onclick = plan;
-}
-intro();
-}
-</script>
+<script>location.replace('https://wearejds.com/es/f/laitanformulario')</script>
 </body>
 </html>

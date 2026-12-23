@@ -4,7 +4,9 @@ const LAITAN = {
   CORREO: 'joselopez@joseduardols.com',
   /* Enlace del calendario para agendar (Calendly, Cal.com o Google Calendar).
      Mientras esté vacío, la reunión se pide por WhatsApp. */
-  AGENDA: ''
+  AGENDA: '',
+  /* Formulario al que llevan todos los botones de agendar */
+  FORMULARIO: 'https://wearejds.com/es/f/laitanformulario'
 };
 document.documentElement.classList.add('js');
 {
@@ -20,7 +22,7 @@ if (foot) foot.innerHTML = `<div class="in">
   <div><a href="/" aria-label="Laitan, inicio">${LOGO}</a>Desarrollo de producto y abastecimiento<br>de herramientas y maquinaria desde China.</div>
   <div class="cols">
     <div><h3>Laitan</h3><a href="/">Lo que hacemos</a><a href="/categorias.html">Categorías y productos</a><a href="/#caso">Caso Tauros</a><a href="/nosotros.html">Sobre nosotros</a></div>
-    <div><h3>Contacto</h3><a href="/diagnostico">Agendar una reunión</a><a href="https://wa.me/${LAITAN.WHATSAPP}" target="_blank" rel="noopener">WhatsApp +86 134 5161 6541</a><a href="mailto:${LAITAN.CORREO}">${LAITAN.CORREO}</a></div>
+    <div><h3>Contacto</h3><a href="https://wearejds.com/es/f/laitanformulario">Agendar una reunión</a><a href="https://wa.me/${LAITAN.WHATSAPP}" target="_blank" rel="noopener">WhatsApp +86 134 5161 6541</a><a href="mailto:${LAITAN.CORREO}">${LAITAN.CORREO}</a></div>
   </div>
   <p class="legal">© 2026 Suzhou Laitan International Trade Co., Ltd. · 苏州莱坦国际贸易有限公司 · Suzhou Industrial Park, Jiangsu, China.<br>Importar y lanzar una marca tiene riesgo. Los resultados dependen de cada negocio.</p></div>`;
 
